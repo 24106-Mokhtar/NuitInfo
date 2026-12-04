@@ -1,0 +1,126 @@
+{
+  "_demo": "Données réelles relevées sur decathlon.fr le 03/12/2026 : nom, marque, prix, note, nombre d'avis et photos (par coloris). Données SIMULÉES rédigées par l'équipe : textes, caractéristiques, tailles et avis détaillés (fiche officielle détaillée non accessible).",
+  "supermodelId": "377009",
+  "webLabel": "Lunettes de natation Spirit Pola gris polarisées noir",
+  "brandLabel": "NABAIJI",
+  "natureLabel": "lunettes de natation",
+  "productNatureGroupLevel1": {
+    "id": "demo",
+    "label": "sports nautiques"
+  },
+  "productNatureGroupLevel2": {
+    "id": "demo",
+    "label": "Lunettes de natation"
+  },
+  "catchline": "Des verres polarisés qui coupent les reflets, en piscine comme en eau libre.",
+  "designedFor": "Les nageurs réguliers qui nagent en extérieur ou sous une forte lumière.",
+  "description": "<p>Les nageurs réguliers qui nagent en extérieur ou sous une forte lumière.</p>",
+  "functionalities": [
+    {
+      "functionalityTitle": "VERRES",
+      "functionalityValue": "Verres polarisés qui limitent les reflets."
+    },
+    {
+      "functionalityTitle": "ANTI-BUÉE",
+      "functionalityValue": "Traitement anti-buée sur la face interne."
+    },
+    {
+      "functionalityTitle": "RÉGLAGE",
+      "functionalityValue": "Sangle et pont de nez ajustables."
+    }
+  ],
+  "productBenefits": [
+    {
+      "productBenefitLabel": "visibilité",
+      "productBenefitValue": "Verres polarisés"
+    },
+    {
+      "productBenefitLabel": "anti-buée",
+      "productBenefitValue": "Traitement interne"
+    },
+    {
+      "productBenefitLabel": "ajustement",
+      "productBenefitValue": "Sangle réglable"
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueLabel": "tous niveaux"
+    },
+    {
+      "structurationTypeLabel": "type de verres",
+      "structurationValueLabel": "polarisés"
+    }
+  ],
+  "sports": [
+    {
+      "sportLabel": "natation"
+    }
+  ],
+  "careInstructions": [
+    {
+      "name": "Rincer à l’eau douce, ne pas frotter l’intérieur des verres."
+    }
+  ],
+  "guarantee": "2",
+  "reviews": {
+    "notation": 4.5,
+    "count": 91
+  },
+  "url": "p/lunettes-de-natation-spirit-pola-gris-polarisees-noir-nouvel-anti-buee/377009/c33c382c382m8982501",
+  "models": [
+    {
+      "modelId": "8982501",
+      "webLabel": "Lunettes de natation Spirit Pola gris polarisées noir noir",
+      "colors": [
+        {
+          "colorId": "8982501",
+          "colorLabel": "noir",
+          "colorHexa": "#1D1D1B"
+        }
+      ],
+      "medias": {
+        "images": {
+          "product": [
+            {
+              "url": "https://contents.mediadecathlon.com/p3066098/k$2819f58cc6ea64def5fc201a7ff43d55/picture.jpg"
+            }
+          ]
+        }
+      },
+      "url": "p/lunettes-de-natation-spirit-pola-gris-polarisees-noir-nouvel-anti-buee/377009/c33c382c382m8982501",
+      "skus": [
+        {
+          "size": "Taille unique",
+          "price": 21.99,
+          "availability": true,
+          "currency": "EUR"
+        }
+      ]
+    }
+  ],
+  "_simulatedReviews": [
+    {
+      "author": "Emma",
+      "rating": 5,
+      "date": "2026-09-15",
+      "title": "Plus de reflets",
+      "text": "En extérieur, la différence est énorme."
+    },
+    {
+      "author": "Louis",
+      "rating": 4,
+      "date": "2026-08-19",
+      "title": "Anti-buée correct",
+      "text": "L’anti-buée tient quelques semaines, ensuite il faut un spray."
+    },
+    {
+      "author": "Jade",
+      "rating": 4,
+      "date": "2026-07-07",
+      "title": "Confortables",
+      "text": "Pas de marques autour des yeux après 1 h."
+    }
+  ]
+}

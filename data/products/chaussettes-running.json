@@ -1,0 +1,188 @@
+{
+  "_demo": "Données réelles relevées sur decathlon.fr le 03/12/2026 : nom, marque, prix, note, nombre d'avis et photos (par coloris). Données SIMULÉES rédigées par l'équipe : textes, caractéristiques, tailles et avis détaillés (fiche officielle détaillée non accessible).",
+  "supermodelId": "348227",
+  "webLabel": "Chaussettes de running KIPRUN Run900 Strap",
+  "brandLabel": "KIPRUN",
+  "natureLabel": "chaussettes de running",
+  "productNatureGroupLevel1": {
+    "id": "demo",
+    "label": "running"
+  },
+  "productNatureGroupLevel2": {
+    "id": "demo",
+    "label": "Chaussettes"
+  },
+  "catchline": "Une chaussette fine et maintenante pour enchaîner les kilomètres sans ampoules.",
+  "designedFor": "Les coureurs réguliers qui veulent limiter les frottements sur route et sur chemin.",
+  "description": "<p>Les coureurs réguliers qui veulent limiter les frottements sur route et sur chemin.</p>",
+  "functionalities": [
+    {
+      "functionalityTitle": "MAINTIEN",
+      "functionalityValue": "Bande de maintien (strap) autour de la voûte plantaire."
+    },
+    {
+      "functionalityTitle": "ANTI-FROTTEMENTS",
+      "functionalityValue": "Pied gauche et pied droit différenciés, sans couture au niveau des orteils."
+    },
+    {
+      "functionalityTitle": "RESPIRABILITÉ",
+      "functionalityValue": "Zones aérées sur le dessus du pied."
+    }
+  ],
+  "productBenefits": [
+    {
+      "productBenefitLabel": "maintien",
+      "productBenefitValue": "Strap autour de la voûte plantaire"
+    },
+    {
+      "productBenefitLabel": "limitation des irritations",
+      "productBenefitValue": "Sans couture au niveau des orteils"
+    },
+    {
+      "productBenefitLabel": "respirabilité",
+      "productBenefitValue": "Zones aérées sur le dessus du pied"
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueLabel": "confirmé"
+    },
+    {
+      "structurationTypeLabel": "hauteur de la chaussette",
+      "structurationValueLabel": "mi-mollet"
+    },
+    {
+      "structurationTypeLabel": "épaisseur de la chaussette",
+      "structurationValueLabel": "fine"
+    }
+  ],
+  "sports": [
+    {
+      "sportLabel": "running"
+    },
+    {
+      "sportLabel": "trail"
+    }
+  ],
+  "careInstructions": [
+    {
+      "name": "Laver à 30 °C, à l’envers. Ne pas utiliser d’adoucissant."
+    }
+  ],
+  "guarantee": "2",
+  "reviews": {
+    "notation": 4.5,
+    "count": 977
+  },
+  "url": "p/chaussettes-de-running-kiprun-run900-strap-noires/348227/c382c382c382m8810962",
+  "models": [
+    {
+      "modelId": "8810962",
+      "webLabel": "Chaussettes de running KIPRUN Run900 Strap noir",
+      "composition": "Chaussettes: 60.0% Polyamide, 35.0% Polyester, 5.0% Élasthanne",
+      "colors": [
+        {
+          "colorId": "8810962",
+          "colorLabel": "noir",
+          "colorHexa": "#1D1D1B"
+        }
+      ],
+      "medias": {
+        "images": {
+          "product": [
+            {
+              "url": "https://contents.mediadecathlon.com/p3026109/k$b457d94f9c4825df60aea9d6e951d53a/picture.jpg"
+            }
+          ]
+        }
+      },
+      "url": "p/chaussettes-de-running-kiprun-run900-strap-noires/348227/c382c382c382m8810962",
+      "skus": [
+        {
+          "size": "35/38",
+          "price": 11.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "39/42",
+          "price": 11.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "43/46",
+          "price": 11.99,
+          "availability": true,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "modelId": "8901388",
+      "webLabel": "Chaussettes de running KIPRUN Run900 Strap kaki",
+      "composition": "Chaussettes: 60.0% Polyamide, 35.0% Polyester, 5.0% Élasthanne",
+      "colors": [
+        {
+          "colorId": "8901388",
+          "colorLabel": "kaki",
+          "colorHexa": "#6B6B3A"
+        }
+      ],
+      "medias": {
+        "images": {
+          "product": [
+            {
+              "url": "https://contents.mediadecathlon.com/p3026209/k$df28bd6784a2523accd380f3eb18b217/picture.jpg"
+            }
+          ]
+        }
+      },
+      "url": "p/chaussettes-de-running-kiprun-run900-strap-khaki/348227/c241c382c382m8901388",
+      "skus": [
+        {
+          "size": "35/38",
+          "price": 11.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "39/42",
+          "price": 11.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "43/46",
+          "price": 11.99,
+          "availability": true,
+          "currency": "EUR"
+        }
+      ]
+    }
+  ],
+  "_simulatedReviews": [
+    {
+      "author": "Julien",
+      "rating": 5,
+      "date": "2026-10-02",
+      "title": "Plus aucune ampoule",
+      "text": "Je fais 40 km par semaine, le maintien est top et aucune ampoule depuis."
+    },
+    {
+      "author": "Sarah",
+      "rating": 4,
+      "date": "2026-09-14",
+      "title": "Confortables mais taillent petit",
+      "text": "Très confortables, mais je chausse du 39 et la taille 39/42 est un peu juste."
+    },
+    {
+      "author": "Marc",
+      "rating": 4,
+      "date": "2026-08-21",
+      "title": "Durables",
+      "text": "Après 6 mois pas de trou, le prix est un peu élevé pour des chaussettes."
+    }
+  ]
+}

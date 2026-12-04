@@ -1,0 +1,26 @@
+{
+  "_source": "DONNÉES SIMULÉES : catalogue générique d'accessoires et règles de recommandation. Aucun prix n'est affiché. Chaque règle est déclenchée par les données du produit (texte, sport, catégorie) et/ou par le terrain choisi.",
+  "items": [
+    { "id": "pedales-auto", "name": "Pédales automatiques", "icon": "Footprints", "search": "pédales automatiques gravel", "text": "pédales automatiques" },
+    { "id": "tubeless", "name": "Kit tubeless (valves + liquide préventif)", "icon": "Disc", "search": "kit tubeless", "text": "tubeless" },
+    { "id": "stickers", "name": "Stickers de protection du cadre", "icon": "Shield", "search": "protection cadre vélo", "text": "stickers de protection", "terrains": ["bikepacking"] },
+    { "id": "garde-boue", "name": "Garde-boue", "icon": "Droplets", "search": "garde boue vélo", "text": "garde.?boue", "terrains": ["boue"] },
+    { "id": "sacoches", "name": "Sacoches de bikepacking", "icon": "Backpack", "search": "sacoche bikepacking", "text": "sacoches", "terrains": ["bikepacking"] },
+    { "id": "pompe", "name": "Pompe avec manomètre", "icon": "Gauge", "search": "pompe vélo manomètre", "text": "pression de vos pneus|pression en chambre" },
+    { "id": "casque", "name": "Casque vélo", "icon": "HardHat", "search": "casque vélo route gravel", "categories": ["Vélo"] },
+    { "id": "eclairage", "name": "Éclairage renforcé + gilet réfléchissant", "icon": "Flashlight", "search": "éclairage vélo", "categories": ["Vélo"], "terrains": ["nuit"] },
+    { "id": "frontale", "name": "Lampe frontale", "icon": "Flashlight", "search": "lampe frontale", "sports": ["randonnée", "trekking", "running"], "terrains": ["nuit"] },
+    { "id": "chaussures-court", "name": "Chaussures de sport de raquette", "icon": "Footprints", "search": "chaussures tennis", "sports": ["tennis", "badminton", "padel", "squash"], "terrains": ["court"] },
+    { "id": "filet-lavage", "name": "Filet de lavage pour textiles de sport", "icon": "Shirt", "search": "filet de lavage", "text": "programme délicat" },
+    { "id": "matelas", "name": "Matelas de randonnée", "icon": "BedDouble", "search": "matelas randonnée", "categories": ["Tentes et abris"], "terrains": ["rando"] },
+    { "id": "kit-reparation", "name": "Kit de réparation de toile", "icon": "Scissors", "search": "kit réparation tente", "text": "double toit", "terrains": ["boue"] },
+    { "id": "chaussettes-run", "name": "Chaussettes de running", "icon": "Footprints", "search": "chaussettes running", "categories": ["Chaussures de running"], "terrains": ["route"] },
+    { "id": "pompe-ballon", "name": "Pompe à ballon avec aiguille", "icon": "Gauge", "search": "pompe ballon", "text": "pression", "sports": ["football"], "terrains": ["pelouse"] },
+    { "id": "plots", "name": "Plots et coupelles d'entraînement", "icon": "Triangle", "search": "plots coupelles football", "sports": ["football"], "terrains": ["pelouse"] },
+    { "id": "gilet", "name": "Gilet d'aide à la flottabilité", "icon": "LifeBuoy", "search": "gilet aide flottabilité kayak", "categories": ["Canoë-kayak"], "terrains": ["eau"] },
+    { "id": "sac-etanche", "name": "Sac étanche", "icon": "Backpack", "search": "sac étanche", "sports": ["kayak", "canoë"], "terrains": ["eau"] },
+    { "id": "pompe-kayak", "name": "Pompe double action", "icon": "Wind", "search": "pompe kayak gonflable", "text": "gonfl" },
+    { "id": "ceinture-cardio", "name": "Ceinture cardio-fréquencemètre", "icon": "HeartPulse", "search": "ceinture cardio", "text": "ceinture cardio", "terrains": ["trail", "route"] },
+    { "id": "film-protection", "name": "Film de protection d'écran", "icon": "Shield", "search": "protection écran montre", "text": "écran", "categories": ["Montres connectées"] }
+  ]
+}

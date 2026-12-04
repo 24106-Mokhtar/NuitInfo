@@ -1,0 +1,126 @@
+{
+  "_demo": "Données réelles relevées sur decathlon.fr le 03/12/2026 : nom, marque, prix, note, nombre d'avis et photos (par coloris). Données SIMULÉES rédigées par l'équipe : textes, caractéristiques, tailles et avis détaillés (fiche officielle détaillée non accessible).",
+  "supermodelId": "343435",
+  "webLabel": "Protège-tibias de football adulte F100",
+  "brandLabel": "KIPSTA",
+  "natureLabel": "protège-tibias",
+  "productNatureGroupLevel1": {
+    "id": "demo",
+    "label": "sports collectifs"
+  },
+  "productNatureGroupLevel2": {
+    "id": "demo",
+    "label": "Protège-tibias"
+  },
+  "catchline": "Des protège-tibias légers et simples pour jouer en toute sécurité.",
+  "designedFor": "Les joueurs débutants qui veulent une protection simple et légère.",
+  "description": "<p>Les joueurs débutants qui veulent une protection simple et légère.</p>",
+  "functionalities": [
+    {
+      "functionalityTitle": "PROTECTION",
+      "functionalityValue": "Coque rigide qui répartit les chocs."
+    },
+    {
+      "functionalityTitle": "CONFORT",
+      "functionalityValue": "Mousse souple au contact de la jambe."
+    }
+  ],
+  "productBenefits": [
+    {
+      "productBenefitLabel": "protection",
+      "productBenefitValue": "Coque rigide"
+    },
+    {
+      "productBenefitLabel": "légèreté",
+      "productBenefitValue": "Très légers"
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueLabel": "débutant"
+    }
+  ],
+  "sports": [
+    {
+      "sportLabel": "football"
+    }
+  ],
+  "careInstructions": [
+    {
+      "name": "Rincer à l’eau claire et laisser sécher à l’air libre."
+    }
+  ],
+  "guarantee": "2",
+  "reviews": {
+    "notation": 4.7,
+    "count": 379
+  },
+  "url": "p/protege-tibias-de-football-adulte-f100-noir/343435/c382m8771720",
+  "models": [
+    {
+      "modelId": "8771720",
+      "webLabel": "Protège-tibias de football adulte F100 noir",
+      "colors": [
+        {
+          "colorId": "8771720",
+          "colorLabel": "noir",
+          "colorHexa": "#1D1D1B"
+        }
+      ],
+      "medias": {
+        "images": {
+          "product": [
+            {
+              "url": "https://contents.mediadecathlon.com/p2689862/k$76bf8b055c019be329da524b9d5b31b7/picture.jpg"
+            }
+          ]
+        }
+      },
+      "url": "p/protege-tibias-de-football-adulte-f100-noir/343435/c382m8771720",
+      "skus": [
+        {
+          "size": "S",
+          "price": 4.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "M",
+          "price": 4.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "L",
+          "price": 4.99,
+          "availability": true,
+          "currency": "EUR"
+        }
+      ]
+    }
+  ],
+  "_simulatedReviews": [
+    {
+      "author": "Ethan",
+      "rating": 5,
+      "date": "2026-10-01",
+      "title": "Légers",
+      "text": "On ne les sent presque pas pendant le match."
+    },
+    {
+      "author": "Nathalie",
+      "rating": 4,
+      "date": "2026-09-07",
+      "title": "Pour mon fils",
+      "text": "Parfaits pour débuter, prendre aussi les chaussettes pour bien les tenir."
+    },
+    {
+      "author": "Kevin",
+      "rating": 4,
+      "date": "2026-08-16",
+      "title": "Basique",
+      "text": "Font le travail pour le prix."
+    }
+  ]
+}

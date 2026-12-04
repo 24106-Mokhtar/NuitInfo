@@ -1,0 +1,16 @@
+{
+  "_source": "DONNÉES SIMULÉES pour la démo : services d'atelier par catégorie de produit (productNatureGroupLevel2). Les tarifs et créneaux ne sont pas réels.",
+  "Vélo": [
+    { "id": "montage", "name": "Montage & premier réglage", "duration": "45 min", "price": 0, "description": "Vélo monté, freins et dérailleur réglés, prêt à rouler." },
+    { "id": "posture", "name": "Réglage de la position", "duration": "30 min", "price": 39, "description": "Hauteur de selle, recul et cintre ajustés à votre morphologie." },
+    { "id": "revision", "name": "Révision complète", "duration": "1 h 30", "price": 59, "description": "Contrôle transmission, freins, roues et serrages." }
+  ],
+  "Tentes et abris": [
+    { "id": "reparation-toile", "name": "Réparation de toile", "duration": "48 h", "price": 15, "description": "Rapiéçage d'un accroc sur le double toit ou la chambre." },
+    { "id": "arceau", "name": "Remplacement d'arceau", "duration": "20 min", "price": 10, "description": "Changement d'un segment d'arceau cassé." }
+  ],
+  "Canoë-kayak": [
+    { "id": "boudin", "name": "Réparation de boudin gonflable", "duration": "48 h", "price": 20, "description": "Recherche de fuite et pose d'une rustine sur une chambre." },
+    { "id": "valve", "name": "Remplacement de valve", "duration": "30 min", "price": 12, "description": "Changement d'une valve de gonflage défectueuse." }
+  ]
+}

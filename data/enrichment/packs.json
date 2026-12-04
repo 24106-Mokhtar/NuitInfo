@@ -1,0 +1,9 @@
+{
+  "_source": "DONNÉES SIMULÉES pour la démo (absentes des JSON Decathlon). Le JSON officiel ne contient que le lot de 3 paires. Les lots de 1 et 5 sont calculés à partir du prix unitaire officiel x un coefficient (unitFactor).",
+  "chaussettes": {
+    "packs": [
+      { "quantity": 1, "unitFactor": 1.25 },
+      { "quantity": 5, "unitFactor": 0.9 }
+    ]
+  }
+}

@@ -1,6 +1,8 @@
-# Équipe-toi — « Description Produit Caméléon »
+# Caméléo
 
-Nuit de l'Info 2026 · Défi Decathlon
+**La fiche produit qui s'adapte à vous.**
+
+Projet réalisé pour la Nuit de l'Info 2026 · Défi Decathlon « Description Produit Caméléon ».
 
 > Une fiche produit qui **change de forme, de ton et de fonctionnalités selon le produit**,
 > puis selon **le lecteur** (niveau de pratique, besoins d'accessibilité).
@@ -252,6 +254,13 @@ data/
 - Responsive vérifié de 375 px à 1 440 px, sans débordement horizontal.
 - Captures de contrôle reproductibles : `node scripts/captures.mjs <dossier>` (Playwright + Microsoft Edge, serveur lancé sur le port 3000). Comparaison avant / après la refonte « Stade de nuit » dans `audit/avant/` et `audit/apres/`.
 - Audit QA complet et reproductible : `node scripts/qa.mjs` (36 vérifications : fonctionnalités, clavier, axe-core, API, catalogue, responsive). Résultats dans `audit/qa/resultats.json`, captures dans `audit/qa/`.
+
+### Identité du site
+
+- Nom : **Caméléo** ; slogan : « La fiche produit qui s'adapte à vous. » Le site n'utilise ni le nom ni le logo Decathlon comme identité.
+- Logo original en SVG (`components/layout/Logo.tsx`) : un caméléon stylisé sur une tuile en dégradé neon → bleu → orange, les trois couleurs des gabarits. Favicon assorti : `app/icon.svg`.
+- Onglets : « Nom du produit · Caméléo » ; description et Open Graph renseignés pour l'accueil, le catalogue, les sports et chaque fiche (avec la photo produit).
+- Le pied de page rappelle discrètement le lien avec le défi : « Projet réalisé pour la Nuit de l'Info 2026 · Défi Decathlon « Description Produit Caméléon » ».
 
 ### Intégration avec le reste de l'application Nuit de l'Info
 

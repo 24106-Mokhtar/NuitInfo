@@ -1,0 +1,136 @@
+{
+  "_demo": "Produit d'illustration ajouté par l'équipe pour montrer que le système est générique. Format identique aux JSON Decathlon, mais les valeurs ne proviennent pas du catalogue officiel.",
+  "supermodelId": "DEMO-TENTE-01",
+  "webLabel": "Tente de trekking 2 places autoportante, Trek 500",
+  "brandLabel": "FORCLAZ",
+  "natureLabel": "tente de trekking",
+  "productNatureGroupLevel1": {
+    "id": "demo",
+    "label": "camping"
+  },
+  "productNatureGroupLevel2": {
+    "id": "demo",
+    "label": "Tentes et abris"
+  },
+  "catchline": "Légère et rapide à monter, cette tente vous suit sur plusieurs jours d'itinérance.",
+  "designedFor": "Les randonneurs qui partent en itinérance sur plusieurs jours et cherchent un abri léger.",
+  "description": "<p>Les randonneurs qui partent en itinérance sur plusieurs jours et cherchent un abri léger.</p>",
+  "functionalities": [
+    {
+      "functionalityTitle": "MONTAGE",
+      "functionalityValue": "Structure autoportante à 2 arceaux croisés.\nMontage en 5 minutes, chambre et double toit solidaires."
+    },
+    {
+      "functionalityTitle": "IMPERMÉABILITÉ",
+      "functionalityValue": "Double toit enduit, coutures étanchées.\nTapis de sol en polyéthylène."
+    },
+    {
+      "functionalityTitle": "HABITABILITÉ",
+      "functionalityValue": "2 portes et 2 absides pour ranger les sacs.\nChambre de 210 x 130 cm."
+    },
+    {
+      "functionalityTitle": "TRANSPORT",
+      "functionalityValue": "Housse de compression fournie.\nPoids total : 2,4 kg."
+    }
+  ],
+  "productBenefits": [
+    {
+      "productBenefitLabel": "légèreté",
+      "productBenefitValue": "2,4 kg tout compris"
+    },
+    {
+      "productBenefitLabel": "facilité de montage",
+      "productBenefitValue": "Autoportante, montage en 5 minutes"
+    },
+    {
+      "productBenefitLabel": "imperméabilité",
+      "productBenefitValue": "Double toit enduit et coutures étanchées"
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueLabel": "tous niveaux"
+    },
+    {
+      "structurationTypeLabel": "nombre de places",
+      "structurationValueLabel": "2 places"
+    },
+    {
+      "structurationTypeLabel": "type de montage",
+      "structurationValueLabel": "autoportante"
+    }
+  ],
+  "sports": [
+    {
+      "sportLabel": "randonnée"
+    },
+    {
+      "sportLabel": "trekking"
+    }
+  ],
+  "careInstructions": [
+    {
+      "name": "Faire sécher la tente avant de la ranger pour éviter les moisissures."
+    }
+  ],
+  "guarantee": "2",
+  "communicationWeight": "2.4 kg",
+  "reviews": {
+    "notation": 4.5,
+    "count": 210
+  },
+  "models": [
+    {
+      "modelId": "DEMO-TENTE-01-VERT",
+      "webLabel": "Tente de trekking 2 places, Trek 500 vert",
+      "colors": [
+        {
+          "colorId": "demo",
+          "colorLabel": "vert",
+          "colorHexa": "#3E6B48"
+        }
+      ],
+      "skus": [
+        {
+          "size": "2 places",
+          "price": 149.99,
+          "availability": true,
+          "currency": "EUR"
+        }
+      ],
+      "medias": {
+        "images": {
+          "product": [
+            {
+              "url": "https://contents.mediadecathlon.com/p2838450/k$d50f3a19e5b3a249b47c6f03723f1503/picture.jpg?format=auto&f=640x0"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "_simulatedReviews": [
+    {
+      "author": "Arthur",
+      "rating": 5,
+      "date": "2026-09-18",
+      "title": "Montage éclair",
+      "text": "Montée en 5 minutes seul, même sous la pluie."
+    },
+    {
+      "author": "Margaux",
+      "rating": 4,
+      "date": "2026-08-22",
+      "title": "Un peu juste à deux",
+      "text": "Très bien mais serrée avec deux gros sacs."
+    },
+    {
+      "author": "Victor",
+      "rating": 4,
+      "date": "2026-07-10",
+      "title": "Résiste au vent",
+      "text": "Nuit venteuse en crête, aucun souci."
+    }
+  ]
+}

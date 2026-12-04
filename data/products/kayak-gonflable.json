@@ -1,0 +1,142 @@
+{
+  "_demo": "Nom, marque, prix (et remise), note, nombre d'avis et photo relevés sur decathlon.fr le 03/12/2026. Textes et caractéristiques rédigés par l'équipe pour l'illustration (fiche officielle détaillée non accessible).",
+  "supermodelId": "365073",
+  "webLabel": "Canoë kayak gonflable 2/3 places - Tribord 100+ Bleu",
+  "brandLabel": "DECATHLON",
+  "natureLabel": "kayak gonflable",
+  "productNatureGroupLevel1": {
+    "id": "demo",
+    "label": "sports nautiques"
+  },
+  "productNatureGroupLevel2": {
+    "id": "demo",
+    "label": "Canoë-kayak"
+  },
+  "catchline": "Gonflé en quelques minutes, rangé dans son sac : partez pagayer en famille sur lac ou rivière calme.",
+  "designedFor": "Les familles et amis qui veulent découvrir le kayak sur eau calme, à 2 ou 3.",
+  "description": "<p>Les familles et amis qui veulent découvrir le kayak sur eau calme, à 2 ou 3.</p>",
+  "functionalities": [
+    {
+      "functionalityTitle": "STABILITÉ",
+      "functionalityValue": "Coque large et boudins latéraux pour une bonne stabilité, idéale pour débuter."
+    },
+    {
+      "functionalityTitle": "GONFLAGE",
+      "functionalityValue": "Plusieurs chambres à gonfler séparément.\nGonflage rapide avec une pompe adaptée."
+    },
+    {
+      "functionalityTitle": "CONFORT",
+      "functionalityValue": "Sièges gonflables avec dossier, réglables selon la configuration 2 ou 3 places."
+    },
+    {
+      "functionalityTitle": "TRANSPORT",
+      "functionalityValue": "Se plie dans un sac de transport pour le coffre de la voiture."
+    },
+    {
+      "functionalityTitle": "SÉCHAGE",
+      "functionalityValue": "Bien rincer et faire sécher le kayak avant de le replier."
+    }
+  ],
+  "productBenefits": [
+    {
+      "productBenefitLabel": "stabilité",
+      "productBenefitValue": "Coque large, rassurante pour débuter"
+    },
+    {
+      "productBenefitLabel": "modularité",
+      "productBenefitValue": "Configuration 2 ou 3 places"
+    },
+    {
+      "productBenefitLabel": "transport",
+      "productBenefitValue": "Rangé dans son sac de transport"
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueLabel": "tous niveaux"
+    },
+    {
+      "structurationTypeLabel": "nombre de places",
+      "structurationValueLabel": "2 ou 3 places"
+    },
+    {
+      "structurationTypeLabel": "type d'eau",
+      "structurationValueLabel": "eau calme"
+    }
+  ],
+  "sports": [
+    {
+      "sportLabel": "kayak"
+    },
+    {
+      "sportLabel": "canoë"
+    }
+  ],
+  "careInstructions": [
+    {
+      "name": "Rincer à l'eau douce après chaque sortie et faire sécher complètement avant de ranger."
+    }
+  ],
+  "guarantee": "2",
+  "reviews": {
+    "notation": 4.2,
+    "count": 206
+  },
+  "models": [
+    {
+      "modelId": "8940857",
+      "webLabel": "Canoë kayak gonflable 2/3 places - Tribord 100+ Bleu",
+      "colors": [
+        {
+          "colorId": "41",
+          "colorLabel": "bleu",
+          "colorHexa": "#2BA6B5"
+        }
+      ],
+      "medias": {
+        "images": {
+          "product": [
+            {
+              "url": "https://contents.mediadecathlon.com/p2855549/k$8a65ffb9687aba2d61fb1176df848593/picture.jpg"
+            }
+          ]
+        }
+      },
+      "skus": [
+        {
+          "size": "2/3 places",
+          "price": 349.99,
+          "previousPrice": 359.99,
+          "discountRate": 3,
+          "availability": true,
+          "currency": "EUR"
+        }
+      ]
+    }
+  ],
+  "_simulatedReviews": [
+    {
+      "author": "Damien",
+      "rating": 5,
+      "date": "2026-08-30",
+      "title": "Super en famille",
+      "text": "Balade de 3 h à trois sur le lac, très stable."
+    },
+    {
+      "author": "Céline",
+      "rating": 4,
+      "date": "2026-08-14",
+      "title": "Gonflage un peu long",
+      "text": "Prévoir une bonne pompe, sinon parfait."
+    },
+    {
+      "author": "Hervé",
+      "rating": 3,
+      "date": "2026-07-21",
+      "title": "Lent",
+      "text": "Stable mais avance lentement, normal pour un gonflable."
+    }
+  ],
+  "url": "p/canoe-kayak-gonflable-2-3-places-tribord-100-bleu/365073/c41m8940857"
+}

@@ -1,0 +1,147 @@
+{
+  "_demo": "Données réelles relevées sur decathlon.fr le 03/12/2026 : nom, marque, prix, note, nombre d'avis et photos (par coloris). Données SIMULÉES rédigées par l'équipe : textes, caractéristiques, tailles et avis détaillés (fiche officielle détaillée non accessible).",
+  "supermodelId": "330041",
+  "webLabel": "Gourde alu 1L avec bouchon instantané, composée à 100% d’alu recyclé",
+  "brandLabel": "QUECHUA",
+  "natureLabel": "gourde",
+  "productNatureGroupLevel1": {
+    "id": "demo",
+    "label": "randonnée"
+  },
+  "productNatureGroupLevel2": {
+    "id": "demo",
+    "label": "Gourdes"
+  },
+  "catchline": "Une gourde légère en aluminium recyclé, qui s’ouvre d’une main en marchant.",
+  "designedFor": "Les randonneurs qui veulent une gourde légère et facile à ouvrir.",
+  "description": "<p>Les randonneurs qui veulent une gourde légère et facile à ouvrir.</p>",
+  "functionalities": [
+    {
+      "functionalityTitle": "OUVERTURE",
+      "functionalityValue": "Bouchon instantané qui s’ouvre d’une main."
+    },
+    {
+      "functionalityTitle": "MATIÈRE",
+      "functionalityValue": "Aluminium 100 % recyclé."
+    }
+  ],
+  "productBenefits": [
+    {
+      "productBenefitLabel": "facilité d’utilisation",
+      "productBenefitValue": "Ouverture d’une main"
+    },
+    {
+      "productBenefitLabel": "légèreté",
+      "productBenefitValue": "Aluminium recyclé"
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueLabel": "tous niveaux"
+    },
+    {
+      "structurationTypeLabel": "contenance",
+      "structurationValueLabel": "1 L"
+    }
+  ],
+  "sports": [
+    {
+      "sportLabel": "randonnée"
+    }
+  ],
+  "careInstructions": [
+    {
+      "name": "Laver à la main avec un goupillon. Ne pas mettre au lave-vaisselle."
+    }
+  ],
+  "guarantee": "2",
+  "reviews": {
+    "notation": 4.6,
+    "count": 4756
+  },
+  "url": "p/gourde-alu-1l-avec-bouchon-instantane-composee-a-100percent-dalu-recycle-bleu/330041/c98m8612536",
+  "models": [
+    {
+      "modelId": "8612536",
+      "webLabel": "Gourde alu 1L avec bouchon instantané, composée à 100% d’alu recyclé bleu",
+      "colors": [
+        {
+          "colorId": "8612536",
+          "colorLabel": "bleu",
+          "colorHexa": "#2F6DB5"
+        }
+      ],
+      "medias": {
+        "images": {
+          "product": [
+            {
+              "url": "https://contents.mediadecathlon.com/p2579584/k$6ca4ddf66bdc61cefd58225cb14ae926/picture.jpg"
+            }
+          ]
+        }
+      },
+      "url": "p/gourde-alu-1l-avec-bouchon-instantane-composee-a-100percent-dalu-recycle-bleu/330041/c98m8612536",
+      "skus": [
+        {
+          "size": "1 L",
+          "price": 9.99,
+          "availability": true,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "modelId": "8914342",
+      "webLabel": "Gourde alu 1L avec bouchon instantané, composée à 100% d’alu recyclé vert",
+      "colors": [
+        {
+          "colorId": "8914342",
+          "colorLabel": "vert",
+          "colorHexa": "#4E8A5B"
+        }
+      ],
+      "medias": {
+        "images": {
+          "product": [
+            {
+              "url": "https://contents.mediadecathlon.com/p2851411/k$c612714aa771cbc61caf653fce5a5761/picture.jpg"
+            }
+          ]
+        }
+      },
+      "url": "p/gourde-alu-1l-avec-bouchon-instantane-composee-a-100percent-dalu-recycle-vert/330041/c261m8914342",
+      "skus": [
+        {
+          "size": "1 L",
+          "price": 9.99,
+          "availability": true,
+          "currency": "EUR"
+        }
+      ]
+    }
+  ],
+  "_simulatedReviews": [
+    {
+      "author": "Lucie",
+      "rating": 5,
+      "date": "2026-09-27",
+      "title": "Pratique",
+      "text": "Le bouchon s’ouvre très facilement d’une main."
+    },
+    {
+      "author": "Mathis",
+      "rating": 3,
+      "date": "2026-08-08",
+      "title": "Se cabosse",
+      "text": "Pratique mais elle se cabosse vite en cas de chute."
+    },
+    {
+      "author": "Chloé",
+      "rating": 5,
+      "date": "2026-06-30",
+      "title": "Légère",
+      "text": "Légère et l’eau reste fraîche un moment."
+    }
+  ]
+}

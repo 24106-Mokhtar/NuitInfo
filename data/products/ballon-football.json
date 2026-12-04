@@ -1,0 +1,125 @@
+{
+  "_demo": "Nom, marque, prix, note, nombre d'avis et photo relevés sur decathlon.fr le 03/12/2026. Textes et caractéristiques rédigés par l'équipe pour l'illustration (fiche officielle détaillée non accessible).",
+  "supermodelId": "331004",
+  "webLabel": "Ballon de football cousu machine TRAINING BALL taille 5 blanc",
+  "brandLabel": "KIPSTA",
+  "natureLabel": "ballon de football",
+  "productNatureGroupLevel1": {
+    "id": "demo",
+    "label": "sports collectifs"
+  },
+  "productNatureGroupLevel2": {
+    "id": "demo",
+    "label": "Ballons de football"
+  },
+  "catchline": "Un ballon solide pour s'entraîner chaque semaine, sur herbe comme sur synthétique.",
+  "designedFor": "Les joueurs qui cherchent un ballon d'entraînement résistant et pas cher.",
+  "description": "<p>Les joueurs qui cherchent un ballon d'entraînement résistant et pas cher.</p>",
+  "functionalities": [
+    {
+      "functionalityTitle": "RÉSISTANCE",
+      "functionalityValue": "Panneaux cousus machine pour encaisser les entraînements répétés."
+    },
+    {
+      "functionalityTitle": "TOUCHER DE BALLE",
+      "functionalityValue": "Revêtement souple pour un contact agréable avec le pied."
+    }
+  ],
+  "productBenefits": [
+    {
+      "productBenefitLabel": "résistance à l'usure",
+      "productBenefitValue": "Panneaux cousus machine, faits pour durer"
+    },
+    {
+      "productBenefitLabel": "rebond",
+      "productBenefitValue": "Garde bien sa pression d'une séance à l'autre"
+    },
+    {
+      "productBenefitLabel": "toucher",
+      "productBenefitValue": "Revêtement souple, agréable au pied"
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueLabel": "débutant"
+    },
+    {
+      "structurationTypeLabel": "taille du ballon",
+      "structurationValueLabel": "taille 5"
+    },
+    {
+      "structurationTypeLabel": "surface de jeu",
+      "structurationValueLabel": "herbe, synthétique"
+    }
+  ],
+  "sports": [
+    {
+      "sportLabel": "football"
+    }
+  ],
+  "careInstructions": [
+    {
+      "name": "Nettoyer avec un chiffon humide. Ne pas laisser au soleil ni près d'une source de chaleur."
+    }
+  ],
+  "guarantee": "2",
+  "reviews": {
+    "notation": 4.7,
+    "count": 4955
+  },
+  "models": [
+    {
+      "modelId": "8789910",
+      "webLabel": "Ballon de football cousu machine TRAINING BALL taille 5 blanc",
+      "colors": [
+        {
+          "colorId": "227",
+          "colorLabel": "blanc",
+          "colorHexa": "#FFFFFF"
+        }
+      ],
+      "medias": {
+        "images": {
+          "product": [
+            {
+              "url": "https://contents.mediadecathlon.com/p3159888/k$77c220e6380d5debbced85a644be8580/picture.jpg"
+            }
+          ]
+        }
+      },
+      "skus": [
+        {
+          "size": "5",
+          "price": 9.99,
+          "availability": true,
+          "currency": "EUR"
+        }
+      ]
+    }
+  ],
+  "_simulatedReviews": [
+    {
+      "author": "Noah",
+      "rating": 5,
+      "date": "2026-10-20",
+      "title": "Increvable",
+      "text": "On joue tous les mercredis depuis un an, il tient toujours."
+    },
+    {
+      "author": "Sandrine",
+      "rating": 4,
+      "date": "2026-09-11",
+      "title": "Pour le club",
+      "text": "Bon ballon d’entraînement, il perd un peu d’air."
+    },
+    {
+      "author": "Tom",
+      "rating": 5,
+      "date": "2026-07-28",
+      "title": "Prix mini",
+      "text": "Pour moins de 10 € c’est imbattable."
+    }
+  ],
+  "url": "p/ballon-de-football-cousu-machine-training-ball-taille-5-blanc/331004/c227m8789910"
+}

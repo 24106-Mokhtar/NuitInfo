@@ -1,0 +1,146 @@
+{
+  "_demo": "Données réelles relevées sur decathlon.fr le 03/12/2026 : nom, marque, prix, note, nombre d'avis et photos (par coloris). Données SIMULÉES rédigées par l'équipe : textes, caractéristiques, tailles et avis détaillés (fiche officielle détaillée non accessible).",
+  "supermodelId": "346447",
+  "webLabel": "Sac de couchage de trekking 0°C, MT500",
+  "brandLabel": "SIMOND",
+  "natureLabel": "sac de couchage",
+  "productNatureGroupLevel1": {
+    "id": "demo",
+    "label": "randonnée"
+  },
+  "productNatureGroupLevel2": {
+    "id": "demo",
+    "label": "Sacs de couchage"
+  },
+  "catchline": "Un sac de couchage compressible pour les nuits fraîches en itinérance.",
+  "designedFor": "Les trekkeurs qui bivouaquent en montagne au printemps et en automne.",
+  "description": "<p>Les trekkeurs qui bivouaquent en montagne au printemps et en automne.</p>",
+  "functionalities": [
+    {
+      "functionalityTitle": "TEMPÉRATURE",
+      "functionalityValue": "Température de confort autour de 0 °C."
+    },
+    {
+      "functionalityTitle": "GARNISSAGE",
+      "functionalityValue": "Garnissage synthétique qui garde la chaleur même humide."
+    },
+    {
+      "functionalityTitle": "COMPRESSION",
+      "functionalityValue": "Housse de compression fournie."
+    },
+    {
+      "functionalityTitle": "FORME",
+      "functionalityValue": "Forme sarcophage pour limiter les pertes de chaleur."
+    },
+    {
+      "functionalityTitle": "CAPUCHE",
+      "functionalityValue": "Capuche ajustable avec cordon de serrage."
+    },
+    {
+      "functionalityTitle": "FERMETURE",
+      "functionalityValue": "Zip double curseur anti-coincement."
+    },
+    {
+      "functionalityTitle": "VOLUME",
+      "functionalityValue": "Se compresse pour tenir dans un sac de 40 L."
+    },
+    {
+      "functionalityTitle": "ENTRETIEN",
+      "functionalityValue": "Aérer après chaque nuit et stocker déplié."
+    }
+  ],
+  "productBenefits": [
+    {
+      "productBenefitLabel": "chaleur",
+      "productBenefitValue": "Confort autour de 0 °C"
+    },
+    {
+      "productBenefitLabel": "compacité",
+      "productBenefitValue": "Housse de compression"
+    },
+    {
+      "productBenefitLabel": "résistance à l’humidité",
+      "productBenefitValue": "Garnissage synthétique"
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueLabel": "confirmé"
+    },
+    {
+      "structurationTypeLabel": "température de confort",
+      "structurationValueLabel": "0 °C"
+    }
+  ],
+  "sports": [
+    {
+      "sportLabel": "trekking"
+    }
+  ],
+  "careInstructions": [
+    {
+      "name": "Laver en machine à 30 °C, programme délicat. Stocker déplié."
+    }
+  ],
+  "guarantee": "2",
+  "reviews": {
+    "notation": 4.7,
+    "count": 834
+  },
+  "url": "p/sac-de-couchage-de-trekking-0degc-mt500/346447/c405m8799901",
+  "models": [
+    {
+      "modelId": "8799901",
+      "webLabel": "Sac de couchage de trekking 0°C, MT500",
+      "colors": [
+        {
+          "colorId": "8799901",
+          "colorLabel": "unique",
+          "colorHexa": "#3E5C76"
+        }
+      ],
+      "medias": {
+        "images": {
+          "product": [
+            {
+              "url": "https://contents.mediadecathlon.com/p2585156/k$e3f37db5a96e495eaa0562d19aa550d5/picture.jpg"
+            }
+          ]
+        }
+      },
+      "url": "p/sac-de-couchage-de-trekking-0degc-mt500/346447/c405m8799901",
+      "skus": [
+        {
+          "size": "Taille unique",
+          "price": 89.99,
+          "availability": true,
+          "currency": "EUR"
+        }
+      ]
+    }
+  ],
+  "_simulatedReviews": [
+    {
+      "author": "Guillaume",
+      "rating": 5,
+      "date": "2026-10-24",
+      "title": "Nuits au chaud",
+      "text": "Bivouac à 2 °C, j’ai eu chaud toute la nuit."
+    },
+    {
+      "author": "Manon",
+      "rating": 4,
+      "date": "2026-09-19",
+      "title": "Un peu encombrant",
+      "text": "Chaud mais il prend de la place même compressé."
+    },
+    {
+      "author": "Rémi",
+      "rating": 4,
+      "date": "2026-08-27",
+      "title": "Bon rapport chaleur/prix",
+      "text": "Moins léger qu’un duvet mais bien moins cher."
+    }
+  ]
+}

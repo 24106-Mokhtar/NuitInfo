@@ -1,0 +1,147 @@
+{
+  "_demo": "Données réelles relevées sur decathlon.fr le 03/12/2026 : nom, marque, prix, note, nombre d'avis et photos (par coloris). Données SIMULÉES rédigées par l'équipe : textes, caractéristiques, tailles et avis détaillés (fiche officielle détaillée non accessible).",
+  "supermodelId": "360462",
+  "webLabel": "Tapis de yoga débutant adhérence et confort 5mm",
+  "brandLabel": "DOMYOS",
+  "natureLabel": "tapis de yoga",
+  "productNatureGroupLevel1": {
+    "id": "demo",
+    "label": "fitness"
+  },
+  "productNatureGroupLevel2": {
+    "id": "demo",
+    "label": "Tapis"
+  },
+  "catchline": "Un tapis confortable et adhérent pour débuter le yoga à la maison.",
+  "designedFor": "Les débutants qui pratiquent le yoga doux à la maison.",
+  "description": "<p>Les débutants qui pratiquent le yoga doux à la maison.</p>",
+  "functionalities": [
+    {
+      "functionalityTitle": "ADHÉRENCE",
+      "functionalityValue": "Surface antidérapante pour garder les postures."
+    },
+    {
+      "functionalityTitle": "CONFORT",
+      "functionalityValue": "Épaisseur de 5 mm pour protéger les genoux."
+    }
+  ],
+  "productBenefits": [
+    {
+      "productBenefitLabel": "adhérence",
+      "productBenefitValue": "Surface antidérapante"
+    },
+    {
+      "productBenefitLabel": "confort",
+      "productBenefitValue": "Épaisseur 5 mm"
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueLabel": "débutant"
+    },
+    {
+      "structurationTypeLabel": "épaisseur",
+      "structurationValueLabel": "5 mm"
+    }
+  ],
+  "sports": [
+    {
+      "sportLabel": "yoga"
+    }
+  ],
+  "careInstructions": [
+    {
+      "name": "Nettoyer avec un chiffon humide et laisser sécher à plat."
+    }
+  ],
+  "guarantee": "2",
+  "reviews": {
+    "notation": 4.6,
+    "count": 732
+  },
+  "url": "p/tapis-de-yoga-debutant-adherence-et-confort-5mm-marron/360462/c184m8928286",
+  "models": [
+    {
+      "modelId": "8928286",
+      "webLabel": "Tapis de yoga débutant adhérence et confort 5mm marron",
+      "colors": [
+        {
+          "colorId": "8928286",
+          "colorLabel": "marron",
+          "colorHexa": "#7A5235"
+        }
+      ],
+      "medias": {
+        "images": {
+          "product": [
+            {
+              "url": "https://contents.mediadecathlon.com/p2940271/k$59e73f3bc780d9d6bae3dddb2f4f0958/picture.jpg"
+            }
+          ]
+        }
+      },
+      "url": "p/tapis-de-yoga-debutant-adherence-et-confort-5mm-marron/360462/c184m8928286",
+      "skus": [
+        {
+          "size": "Taille unique",
+          "price": 19.99,
+          "availability": true,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "modelId": "8928284",
+      "webLabel": "Tapis de yoga débutant adhérence et confort 5mm bleu foncé",
+      "colors": [
+        {
+          "colorId": "8928284",
+          "colorLabel": "bleu foncé",
+          "colorHexa": "#243B63"
+        }
+      ],
+      "medias": {
+        "images": {
+          "product": [
+            {
+              "url": "https://contents.mediadecathlon.com/p2940263/k$a5497573eda45c1fa216dc2723cbb610/picture.jpg"
+            }
+          ]
+        }
+      },
+      "url": "p/tapis-de-yoga-debutant-adherence-et-confort-5mm-bleu-fonce/360462/c364m8928284",
+      "skus": [
+        {
+          "size": "Taille unique",
+          "price": 19.99,
+          "availability": true,
+          "currency": "EUR"
+        }
+      ]
+    }
+  ],
+  "_simulatedReviews": [
+    {
+      "author": "Camille",
+      "rating": 5,
+      "date": "2026-11-01",
+      "title": "Idéal pour débuter",
+      "text": "Confortable et ne glisse pas."
+    },
+    {
+      "author": "Fanny",
+      "rating": 4,
+      "date": "2026-09-28",
+      "title": "Odeur au début",
+      "text": "Légère odeur les premiers jours, ensuite parfait."
+    },
+    {
+      "author": "Aline",
+      "rating": 4,
+      "date": "2026-08-13",
+      "title": "Bon rapport qualité-prix",
+      "text": "Un peu fin pour les genoux sensibles."
+    }
+  ]
+}

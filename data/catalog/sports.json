@@ -1,0 +1,12 @@
+{
+  "_info": "Univers sportifs du catalogue. Un produit est rangé dans l'univers qui contient l'un de ses sports (champ \"sports\" du JSON produit), dans l'ordre de ses sports. Ajouter un univers = ajouter une entrée ici.",
+  "sports": [
+    { "slug": "running", "label": "Running", "tagline": "Courir plus loin, plus souvent.", "sports": ["running", "trail", "course à pied"] },
+    { "slug": "velo", "label": "Vélo", "tagline": "Route, gravel ou vélotaf : roulez équipé.", "sports": ["cyclotourisme", "gravel", "cyclisme", "vélo route", "vélo de ville", "vélo"] },
+    { "slug": "randonnee", "label": "Randonnée & camping", "tagline": "Marcher, bivouaquer, recommencer.", "sports": ["randonnée", "trekking", "camping"] },
+    { "slug": "football", "label": "Football", "tagline": "De l'entraînement au match.", "sports": ["football"] },
+    { "slug": "sports-nautiques", "label": "Sports nautiques", "tagline": "Nager, pagayer, surfer.", "sports": ["natation", "kayak", "canoë", "surf"] },
+    { "slug": "fitness", "label": "Fitness", "tagline": "S'entraîner à la maison.", "sports": ["fitness", "yoga", "musculation", "cardio-training", "pilates"] },
+    { "slug": "raquette", "label": "Sports de raquette", "tagline": "Tennis, badminton, padel, squash.", "sports": ["tennis", "badminton", "padel", "squash"] }
+  ]
+}

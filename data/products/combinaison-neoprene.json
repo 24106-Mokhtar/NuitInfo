@@ -1,0 +1,168 @@
+{
+  "_demo": "Données réelles relevées sur decathlon.fr le 03/12/2026 : nom, marque, prix, note, nombre d'avis et photos (par coloris). Données SIMULÉES rédigées par l'équipe : textes, caractéristiques, tailles et avis détaillés (fiche officielle détaillée non accessible).",
+  "supermodelId": "334991",
+  "webLabel": "Combinaison surf 500 backzip néoprène 4/3 mm homme",
+  "brandLabel": "DECATHLON",
+  "natureLabel": "combinaison néoprène",
+  "productNatureGroupLevel1": {
+    "id": "demo",
+    "label": "sports nautiques"
+  },
+  "productNatureGroupLevel2": {
+    "id": "demo",
+    "label": "Combinaisons"
+  },
+  "catchline": "Une combinaison 4/3 mm souple et chaude pour surfer au printemps et à l’automne.",
+  "designedFor": "Les surfeurs confirmés qui surfent dans une eau entre 12 et 17 °C.",
+  "description": "<p>Les surfeurs confirmés qui surfent dans une eau entre 12 et 17 °C.</p>",
+  "functionalities": [
+    {
+      "functionalityTitle": "CHALEUR",
+      "functionalityValue": "Néoprène 4 mm sur le torse, 3 mm sur les bras et les jambes."
+    },
+    {
+      "functionalityTitle": "SOUPLESSE",
+      "functionalityValue": "Néoprène souple pour ramer sans gêne aux épaules."
+    },
+    {
+      "functionalityTitle": "ÉTANCHÉITÉ",
+      "functionalityValue": "Coutures collées et cousues pour limiter les entrées d’eau."
+    },
+    {
+      "functionalityTitle": "FERMETURE",
+      "functionalityValue": "Zip dorsal (backzip) avec cordon pour l’enfiler seul."
+    },
+    {
+      "functionalityTitle": "GENOUX",
+      "functionalityValue": "Renforts aux genoux contre l’abrasion."
+    },
+    {
+      "functionalityTitle": "TEMPÉRATURE",
+      "functionalityValue": "Pour une eau entre 12 et 17 °C."
+    },
+    {
+      "functionalityTitle": "ENTRETIEN",
+      "functionalityValue": "Rincer à l’eau douce après chaque session et sécher à l’ombre."
+    },
+    {
+      "functionalityTitle": "CHOISIR SA TAILLE",
+      "functionalityValue": "Taille de l’utilisateur :\nS : 165 - 172 cm\nM : 172 - 178 cm\nL : 178 - 184 cm\nXL : 184 - 190 cm\nTour de poitrine :\nS : 88 - 94 cm\nM : 94 - 100 cm\nL : 100 - 106 cm\nXL : 106 - 112 cm"
+    }
+  ],
+  "productBenefits": [
+    {
+      "productBenefitLabel": "chaleur",
+      "productBenefitValue": "Néoprène 4/3 mm"
+    },
+    {
+      "productBenefitLabel": "souplesse",
+      "productBenefitValue": "Néoprène souple aux épaules"
+    },
+    {
+      "productBenefitLabel": "étanchéité",
+      "productBenefitValue": "Coutures collées et cousues"
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueLabel": "confirmé"
+    },
+    {
+      "structurationTypeLabel": "épaisseur",
+      "structurationValueLabel": "4/3 mm"
+    },
+    {
+      "structurationTypeLabel": "fermeture",
+      "structurationValueLabel": "dorsale (backzip)"
+    }
+  ],
+  "sports": [
+    {
+      "sportLabel": "surf"
+    }
+  ],
+  "careInstructions": [
+    {
+      "name": "Rincer à l’eau douce, sécher à l’ombre sur un cintre large."
+    }
+  ],
+  "guarantee": "2",
+  "reviews": {
+    "notation": 4.6,
+    "count": 102
+  },
+  "url": "p/combinaison-surf-500-backzip-neoprene-4-3-mm-homme-black/334991/c381c227m8788421",
+  "models": [
+    {
+      "modelId": "8788421",
+      "webLabel": "Combinaison surf 500 backzip néoprène 4/3 mm homme noir",
+      "colors": [
+        {
+          "colorId": "8788421",
+          "colorLabel": "noir",
+          "colorHexa": "#1D1D1B"
+        }
+      ],
+      "medias": {
+        "images": {
+          "product": [
+            {
+              "url": "https://contents.mediadecathlon.com/p3142755/k$4484ad3b2c9e107af02ff8137e118f60/picture.jpg"
+            }
+          ]
+        }
+      },
+      "url": "p/combinaison-surf-500-backzip-neoprene-4-3-mm-homme-black/334991/c381c227m8788421",
+      "skus": [
+        {
+          "size": "S",
+          "price": 134.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "M",
+          "price": 134.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "L",
+          "price": 134.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "XL",
+          "price": 134.99,
+          "availability": true,
+          "currency": "EUR"
+        }
+      ]
+    }
+  ],
+  "_simulatedReviews": [
+    {
+      "author": "Maxime",
+      "rating": 5,
+      "date": "2026-10-30",
+      "title": "Chaude et souple",
+      "text": "Sessions de 2 h dans une eau à 14 °C sans avoir froid."
+    },
+    {
+      "author": "Pauline",
+      "rating": 4,
+      "date": "2026-10-08",
+      "title": "Taille bien",
+      "text": "Le guide des tailles est fiable, un peu dure à enfiler."
+    },
+    {
+      "author": "Benoît",
+      "rating": 4,
+      "date": "2026-09-01",
+      "title": "Bonne durabilité",
+      "text": "Une saison complète, aucune couture abîmée."
+    }
+  ]
+}

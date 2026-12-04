@@ -1,0 +1,127 @@
+{
+  "_demo": "Données réelles relevées sur decathlon.fr le 03/12/2026 : nom, marque, prix, note, nombre d'avis et photos (par coloris). Données SIMULÉES rédigées par l'équipe : textes, caractéristiques, tailles et avis détaillés (fiche officielle détaillée non accessible).",
+  "supermodelId": "130442",
+  "webLabel": "Paire d'haltères fitness 2*3 kg, fonte en partie recyclée",
+  "brandLabel": "DOMYOS",
+  "natureLabel": "haltères",
+  "productNatureGroupLevel1": {
+    "id": "demo",
+    "label": "fitness"
+  },
+  "productNatureGroupLevel2": {
+    "id": "demo",
+    "label": "Haltères"
+  },
+  "catchline": "Deux haltères de 3 kg pour se renforcer en douceur à la maison.",
+  "designedFor": "Les débutants qui veulent tonifier bras et épaules à la maison.",
+  "description": "<p>Les débutants qui veulent tonifier bras et épaules à la maison.</p>",
+  "functionalities": [
+    {
+      "functionalityTitle": "PRISE EN MAIN",
+      "functionalityValue": "Revêtement antidérapant pour une bonne prise."
+    },
+    {
+      "functionalityTitle": "MATIÈRE",
+      "functionalityValue": "Fonte en partie recyclée."
+    },
+    {
+      "functionalityTitle": "RANGEMENT",
+      "functionalityValue": "Forme hexagonale : ils ne roulent pas au sol."
+    }
+  ],
+  "productBenefits": [
+    {
+      "productBenefitLabel": "prise en main",
+      "productBenefitValue": "Revêtement antidérapant"
+    },
+    {
+      "productBenefitLabel": "stabilité",
+      "productBenefitValue": "Forme hexagonale"
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueLabel": "débutant"
+    },
+    {
+      "structurationTypeLabel": "conditionnement",
+      "structurationValueLabel": "lot de 2 haltères"
+    },
+    {
+      "structurationTypeLabel": "poids",
+      "structurationValueLabel": "3 kg"
+    }
+  ],
+  "sports": [
+    {
+      "sportLabel": "musculation"
+    }
+  ],
+  "careInstructions": [
+    {
+      "name": "Essuyer avec un chiffon humide."
+    }
+  ],
+  "guarantee": "2",
+  "reviews": {
+    "notation": 4.8,
+    "count": 2326
+  },
+  "url": "p/paire-d-halteres-fitness-2-3-kg-gris-fonte-en-partie-recyclee/130442/c251c344m8336581",
+  "models": [
+    {
+      "modelId": "8336581",
+      "webLabel": "Paire d'haltères fitness 2*3 kg, fonte en partie recyclée gris",
+      "colors": [
+        {
+          "colorId": "8336581",
+          "colorLabel": "gris",
+          "colorHexa": "#8A8D91"
+        }
+      ],
+      "medias": {
+        "images": {
+          "product": [
+            {
+              "url": "https://contents.mediadecathlon.com/p2720254/k$16ce4a3748b54af114b6f1b0f92829f8/picture.jpg"
+            }
+          ]
+        }
+      },
+      "url": "p/paire-d-halteres-fitness-2-3-kg-gris-fonte-en-partie-recyclee/130442/c251c344m8336581",
+      "skus": [
+        {
+          "size": "2 x 3 kg",
+          "price": 19.99,
+          "availability": true,
+          "currency": "EUR",
+          "itemQuantity": 2
+        }
+      ]
+    }
+  ],
+  "_simulatedReviews": [
+    {
+      "author": "Nicolas",
+      "rating": 5,
+      "date": "2026-10-15",
+      "title": "Parfaits",
+      "text": "Bonne prise en main et ils ne roulent pas."
+    },
+    {
+      "author": "Laura",
+      "rating": 5,
+      "date": "2026-09-04",
+      "title": "Compacts",
+      "text": "Faciles à ranger dans un appartement."
+    },
+    {
+      "author": "Dylan",
+      "rating": 4,
+      "date": "2026-07-23",
+      "title": "Trop légers pour moi",
+      "text": "Bonne qualité mais je vais vite passer à plus lourd."
+    }
+  ]
+}

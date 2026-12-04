@@ -1,0 +1,156 @@
+{
+  "_demo": "Données réelles relevées sur decathlon.fr le 03/12/2026 : nom, marque, prix, note, nombre d'avis et photos (par coloris). Données SIMULÉES rédigées par l'équipe : textes, caractéristiques, tailles et avis détaillés (fiche officielle détaillée non accessible).",
+  "supermodelId": "353185",
+  "webLabel": "Vélo d'appartement connecté et auto-alimenté, EB900 B",
+  "brandLabel": "DOMYOS",
+  "natureLabel": "vélo d'appartement",
+  "productNatureGroupLevel1": {
+    "id": "demo",
+    "label": "fitness"
+  },
+  "productNatureGroupLevel2": {
+    "id": "demo",
+    "label": "Vélos d'appartement"
+  },
+  "catchline": "Connecté et sans prise électrique : votre pédalage alimente la console.",
+  "designedFor": "Les sportifs confirmés qui suivent des programmes d’entraînement cardio à la maison.",
+  "description": "<p>Les sportifs confirmés qui suivent des programmes d’entraînement cardio à la maison.</p>",
+  "functionalities": [
+    {
+      "functionalityTitle": "AUTO-ALIMENTATION",
+      "functionalityValue": "Le pédalage alimente la console : aucune prise nécessaire."
+    },
+    {
+      "functionalityTitle": "CONNEXION",
+      "functionalityValue": "Compatible avec des applications d’entraînement via Bluetooth."
+    },
+    {
+      "functionalityTitle": "RÉSISTANCE",
+      "functionalityValue": "Résistance électromagnétique pilotée par la console."
+    },
+    {
+      "functionalityTitle": "PROGRAMMES",
+      "functionalityValue": "Programmes d’entraînement intégrés."
+    },
+    {
+      "functionalityTitle": "SILENCE",
+      "functionalityValue": "Fonctionnement silencieux, idéal en appartement."
+    },
+    {
+      "functionalityTitle": "RÉGLAGES",
+      "functionalityValue": "Selle et guidon réglables pour plusieurs utilisateurs."
+    },
+    {
+      "functionalityTitle": "CONSOLE",
+      "functionalityValue": "Affichage vitesse, distance, puissance et fréquence cardiaque."
+    },
+    {
+      "functionalityTitle": "ENTRETIEN",
+      "functionalityValue": "Essuyer la transpiration après chaque séance et vérifier les serrages chaque mois."
+    }
+  ],
+  "productBenefits": [
+    {
+      "productBenefitLabel": "autonomie",
+      "productBenefitValue": "Auto-alimenté, sans prise"
+    },
+    {
+      "productBenefitLabel": "connectivité",
+      "productBenefitValue": "Bluetooth, applications d’entraînement"
+    },
+    {
+      "productBenefitLabel": "silence",
+      "productBenefitValue": "Résistance électromagnétique"
+    },
+    {
+      "productBenefitLabel": "polyvalence",
+      "productBenefitValue": "Selle et guidon réglables"
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueLabel": "confirmé"
+    },
+    {
+      "structurationTypeLabel": "type de résistance",
+      "structurationValueLabel": "électromagnétique"
+    },
+    {
+      "structurationTypeLabel": "connecté",
+      "structurationValueLabel": "connecté"
+    }
+  ],
+  "sports": [
+    {
+      "sportLabel": "cardio-training"
+    }
+  ],
+  "careInstructions": [
+    {
+      "name": "Essuyer la transpiration après chaque séance."
+    }
+  ],
+  "guarantee": "2",
+  "reviews": {
+    "notation": 4.5,
+    "count": 845
+  },
+  "url": "p/velo-d-appartement-connecte-et-auto-alimente-eb900-b-garanti-par-decathlon/353185/c344m8872852",
+  "models": [
+    {
+      "modelId": "8872852",
+      "webLabel": "Vélo d'appartement connecté et auto-alimenté, EB900 B noir",
+      "colors": [
+        {
+          "colorId": "8872852",
+          "colorLabel": "noir",
+          "colorHexa": "#1D1D1B"
+        }
+      ],
+      "medias": {
+        "images": {
+          "product": [
+            {
+              "url": "https://contents.mediadecathlon.com/p3266600/k$b80701440d1c822bb557deb481c8d460/picture.jpg"
+            }
+          ]
+        }
+      },
+      "url": "p/velo-d-appartement-connecte-et-auto-alimente-eb900-b-garanti-par-decathlon/353185/c344m8872852",
+      "skus": [
+        {
+          "size": "Taille unique",
+          "price": 399.99,
+          "availability": true,
+          "currency": "EUR",
+          "previousPrice": 499.99,
+          "discountRate": 20
+        }
+      ]
+    }
+  ],
+  "_simulatedReviews": [
+    {
+      "author": "Stéphane",
+      "rating": 5,
+      "date": "2026-11-02",
+      "title": "Silencieux",
+      "text": "Je pédale le soir sans déranger les voisins."
+    },
+    {
+      "author": "Isabelle",
+      "rating": 4,
+      "date": "2026-10-09",
+      "title": "Connexion parfois capricieuse",
+      "text": "Super vélo, le Bluetooth décroche de temps en temps."
+    },
+    {
+      "author": "Franck",
+      "rating": 5,
+      "date": "2026-08-31",
+      "title": "Pas de prise !",
+      "text": "Plus besoin de rallonge, très pratique."
+    }
+  ]
+}

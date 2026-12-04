@@ -1,0 +1,234 @@
+{
+  "_demo": "Données réelles relevées sur decathlon.fr le 03/12/2026 : nom, marque, prix, note, nombre d'avis et photos (par coloris). Données SIMULÉES rédigées par l'équipe : textes, caractéristiques, tailles et avis détaillés (fiche officielle détaillée non accessible).",
+  "supermodelId": "168916",
+  "webLabel": "Bidon vélo SoftFlow M 650ml",
+  "brandLabel": "TRIBAN",
+  "natureLabel": "bidon vélo",
+  "productNatureGroupLevel1": {
+    "id": "demo",
+    "label": "cycle"
+  },
+  "productNatureGroupLevel2": {
+    "id": "demo",
+    "label": "Bidons"
+  },
+  "catchline": "Un bidon souple qui se presse d’une main pour boire sans s’arrêter.",
+  "designedFor": "Les cyclistes qui veulent s’hydrater facilement pendant leurs sorties.",
+  "description": "<p>Les cyclistes qui veulent s’hydrater facilement pendant leurs sorties.</p>",
+  "functionalities": [
+    {
+      "functionalityTitle": "DÉBIT",
+      "functionalityValue": "Corps souple : une pression suffit pour boire."
+    },
+    {
+      "functionalityTitle": "ENTRETIEN",
+      "functionalityValue": "Large ouverture pour un nettoyage facile."
+    }
+  ],
+  "productBenefits": [
+    {
+      "productBenefitLabel": "facilité d’utilisation",
+      "productBenefitValue": "Se presse d’une main"
+    },
+    {
+      "productBenefitLabel": "contenance",
+      "productBenefitValue": "650 ml"
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueLabel": "tous niveaux"
+    },
+    {
+      "structurationTypeLabel": "contenance",
+      "structurationValueLabel": "650 ml"
+    }
+  ],
+  "sports": [
+    {
+      "sportLabel": "cyclisme"
+    }
+  ],
+  "careInstructions": [
+    {
+      "name": "Rincer après usage. Lavable au lave-vaisselle (panier du haut)."
+    }
+  ],
+  "guarantee": "2",
+  "reviews": {
+    "notation": 4.7,
+    "count": 3248
+  },
+  "url": "p/bidon-velo-softflow-m-650ml-noir/168916/c382c382c3m8487247",
+  "models": [
+    {
+      "modelId": "8487247",
+      "webLabel": "Bidon vélo SoftFlow M 650ml noir",
+      "colors": [
+        {
+          "colorId": "8487247",
+          "colorLabel": "noir",
+          "colorHexa": "#1D1D1B"
+        }
+      ],
+      "medias": {
+        "images": {
+          "product": [
+            {
+              "url": "https://contents.mediadecathlon.com/p3072849/k$9370b3f695e125a74307dc1d6a79ee9b/picture.jpg"
+            }
+          ]
+        }
+      },
+      "url": "p/bidon-velo-softflow-m-650ml-noir/168916/c382c382c3m8487247",
+      "skus": [
+        {
+          "size": "650 ml",
+          "price": 4.99,
+          "availability": true,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "modelId": "8756784",
+      "webLabel": "Bidon vélo SoftFlow M 650ml bleu",
+      "colors": [
+        {
+          "colorId": "8756784",
+          "colorLabel": "bleu",
+          "colorHexa": "#2F6DB5"
+        }
+      ],
+      "medias": {
+        "images": {
+          "product": [
+            {
+              "url": "https://contents.mediadecathlon.com/p3072949/k$a1b49cb6d781dbf879ddad95abe826e7/picture.jpg"
+            }
+          ]
+        }
+      },
+      "url": "p/bidon-velo-softflow-m-650ml-bleu/168916/c164c382m8756784",
+      "skus": [
+        {
+          "size": "650 ml",
+          "price": 4.99,
+          "availability": true,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "modelId": "8756783",
+      "webLabel": "Bidon vélo SoftFlow M 650ml jaune",
+      "colors": [
+        {
+          "colorId": "8756783",
+          "colorLabel": "jaune",
+          "colorHexa": "#F2D43A"
+        }
+      ],
+      "medias": {
+        "images": {
+          "product": [
+            {
+              "url": "https://contents.mediadecathlon.com/p3072865/k$a85750ffb9ba6f0a6e03aa8411926c00/picture.jpg"
+            }
+          ]
+        }
+      },
+      "url": "p/bidon-velo-softflow-m-650ml-jaune/168916/c132c382m8756783",
+      "skus": [
+        {
+          "size": "650 ml",
+          "price": 4.99,
+          "availability": true,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "modelId": "8756785",
+      "webLabel": "Bidon vélo SoftFlow M 650ml kaki",
+      "colors": [
+        {
+          "colorId": "8756785",
+          "colorLabel": "kaki",
+          "colorHexa": "#6B6B3A"
+        }
+      ],
+      "medias": {
+        "images": {
+          "product": [
+            {
+              "url": "https://contents.mediadecathlon.com/p3072923/k$8b2072eb69d8bc671b5dd9aa32d66281/picture.jpg"
+            }
+          ]
+        }
+      },
+      "url": "p/bidon-velo-softflow-m-650ml-kaki/168916/c219c382m8756785",
+      "skus": [
+        {
+          "size": "650 ml",
+          "price": 4.99,
+          "availability": true,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "modelId": "8756787",
+      "webLabel": "Bidon vélo SoftFlow M 650ml rouge",
+      "colors": [
+        {
+          "colorId": "8756787",
+          "colorLabel": "rouge",
+          "colorHexa": "#C8322B"
+        }
+      ],
+      "medias": {
+        "images": {
+          "product": [
+            {
+              "url": "https://contents.mediadecathlon.com/p3072874/k$6e26cb4ff472407d8bb95db8041db9c1/picture.jpg"
+            }
+          ]
+        }
+      },
+      "url": "p/bidon-velo-softflow-m-650ml-rouge/168916/c274c382m8756787",
+      "skus": [
+        {
+          "size": "650 ml",
+          "price": 4.99,
+          "availability": true,
+          "currency": "EUR"
+        }
+      ]
+    }
+  ],
+  "_simulatedReviews": [
+    {
+      "author": "Léa",
+      "rating": 5,
+      "date": "2026-09-09",
+      "title": "Simple et efficace",
+      "text": "Il ne fuit pas et se presse facilement."
+    },
+    {
+      "author": "Paul",
+      "rating": 4,
+      "date": "2026-08-11",
+      "title": "Goût plastique au début",
+      "text": "Un léger goût les premiers jours, ensuite parfait."
+    },
+    {
+      "author": "Inès",
+      "rating": 5,
+      "date": "2026-06-25",
+      "title": "Prix imbattable",
+      "text": "À ce prix j’en ai pris trois de couleurs différentes."
+    }
+  ]
+}

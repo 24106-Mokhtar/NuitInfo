@@ -1,0 +1,313 @@
+{
+  "_demo": "Données réelles relevées sur decathlon.fr le 03/12/2026 : nom, marque, prix, note, nombre d'avis et photos (par coloris). Données SIMULÉES rédigées par l'équipe : textes, caractéristiques, tailles et avis détaillés (fiche officielle détaillée non accessible).",
+  "supermodelId": "339765",
+  "webLabel": "T-shirt de running respirant Homme - KIPRUN Run 500 Dry",
+  "brandLabel": "KIPRUN",
+  "natureLabel": "t-shirt de running",
+  "productNatureGroupLevel1": {
+    "id": "demo",
+    "label": "running"
+  },
+  "productNatureGroupLevel2": {
+    "id": "demo",
+    "label": "T-shirts"
+  },
+  "catchline": "Léger et respirant, il sèche vite pour vos premières sorties comme pour l’entraînement.",
+  "designedFor": "Les coureurs débutants qui cherchent un t-shirt léger qui évacue la transpiration.",
+  "description": "<p>Les coureurs débutants qui cherchent un t-shirt léger qui évacue la transpiration.</p>",
+  "functionalities": [
+    {
+      "functionalityTitle": "RESPIRABILITÉ",
+      "functionalityValue": "Tissu maille aérée qui évacue la transpiration."
+    },
+    {
+      "functionalityTitle": "SÉCHAGE RAPIDE",
+      "functionalityValue": "Fibre synthétique qui sèche vite après la sortie."
+    }
+  ],
+  "productBenefits": [
+    {
+      "productBenefitLabel": "respirabilité",
+      "productBenefitValue": "Maille aérée"
+    },
+    {
+      "productBenefitLabel": "séchage rapide",
+      "productBenefitValue": "Sèche vite"
+    },
+    {
+      "productBenefitLabel": "légèreté",
+      "productBenefitValue": "Tissu fin et léger"
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueLabel": "débutant"
+    },
+    {
+      "structurationTypeLabel": "type de manches",
+      "structurationValueLabel": "manches courtes"
+    },
+    {
+      "structurationTypeLabel": "coupe",
+      "structurationValueLabel": "droite"
+    }
+  ],
+  "sports": [
+    {
+      "sportLabel": "running"
+    }
+  ],
+  "careInstructions": [
+    {
+      "name": "Lavable en machine à 30 °C. Ne pas repasser."
+    }
+  ],
+  "guarantee": "2",
+  "reviews": {
+    "notation": 4.8,
+    "count": 6942
+  },
+  "url": "p/t-shirt-de-running-respirant-homme-kiprun-run-500-dry-noir/339765/c382m8861547",
+  "models": [
+    {
+      "modelId": "8861547",
+      "webLabel": "T-shirt de running respirant Homme - KIPRUN Run 500 Dry noir",
+      "composition": "T-shirt: 100.0% Polyester",
+      "colors": [
+        {
+          "colorId": "8861547",
+          "colorLabel": "noir",
+          "colorHexa": "#1D1D1B"
+        }
+      ],
+      "medias": {
+        "images": {
+          "product": [
+            {
+              "url": "https://contents.mediadecathlon.com/p3278747/k$b7d3045faa0591f87459f08cc064b945/picture.jpg"
+            }
+          ]
+        }
+      },
+      "url": "p/t-shirt-de-running-respirant-homme-kiprun-run-500-dry-noir/339765/c382m8861547",
+      "skus": [
+        {
+          "size": "S",
+          "price": 14.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "M",
+          "price": 14.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "L",
+          "price": 14.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "XL",
+          "price": 14.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "XXL",
+          "price": 14.99,
+          "availability": true,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "modelId": "8861543",
+      "webLabel": "T-shirt de running respirant Homme - KIPRUN Run 500 Dry vert foncé grisé",
+      "composition": "T-shirt: 100.0% Polyester",
+      "colors": [
+        {
+          "colorId": "8861543",
+          "colorLabel": "vert foncé grisé",
+          "colorHexa": "#3F5A4C"
+        }
+      ],
+      "medias": {
+        "images": {
+          "product": [
+            {
+              "url": "https://contents.mediadecathlon.com/p3013192/k$e38710d3423e2524dba5c6612a5c62bb/picture.jpg"
+            }
+          ]
+        }
+      },
+      "url": "p/t-shirt-de-running-respirant-homme-kiprun-run-500-dry-vert-fonce-grise/339765/c311m8861543",
+      "skus": [
+        {
+          "size": "S",
+          "price": 14.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "M",
+          "price": 14.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "L",
+          "price": 14.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "XL",
+          "price": 14.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "XXL",
+          "price": 14.99,
+          "availability": true,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "modelId": "8903014",
+      "webLabel": "T-shirt de running respirant Homme - KIPRUN Run 500 Dry vert d'eau",
+      "composition": "T-shirt: 100.0% Polyester",
+      "colors": [
+        {
+          "colorId": "8903014",
+          "colorLabel": "vert d'eau",
+          "colorHexa": "#BDEBD8"
+        }
+      ],
+      "medias": {
+        "images": {
+          "product": [
+            {
+              "url": "https://contents.mediadecathlon.com/p2788461/k$35ef81a25a1668aacade990a3d632d0a/picture.jpg"
+            }
+          ]
+        }
+      },
+      "url": "p/t-shirt-de-running-respirant-homme-kiprun-run-500-dry/339765/c266m8903014",
+      "skus": [
+        {
+          "size": "S",
+          "price": 14.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "M",
+          "price": 14.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "L",
+          "price": 14.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "XL",
+          "price": 14.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "XXL",
+          "price": 14.99,
+          "availability": true,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "modelId": "8969985",
+      "webLabel": "T-shirt de running respirant Homme - KIPRUN Run 500 Dry jaune",
+      "composition": "T-shirt: 100.0% Polyester",
+      "colors": [
+        {
+          "colorId": "8969985",
+          "colorLabel": "jaune",
+          "colorHexa": "#F2D43A"
+        }
+      ],
+      "medias": {
+        "images": {
+          "product": [
+            {
+              "url": "https://contents.mediadecathlon.com/p3014060/k$e100e5ac564ef13c32f68235ab3caecb/picture.jpg"
+            }
+          ]
+        }
+      },
+      "url": "p/t-shirt-de-running-respirant-homme-kiprun-run-500-jaune/339765/c269m8969985",
+      "skus": [
+        {
+          "size": "S",
+          "price": 14.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "M",
+          "price": 14.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "L",
+          "price": 14.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "XL",
+          "price": 14.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "XXL",
+          "price": 14.99,
+          "availability": true,
+          "currency": "EUR"
+        }
+      ]
+    }
+  ],
+  "_simulatedReviews": [
+    {
+      "author": "Nadia",
+      "rating": 5,
+      "date": "2026-11-03",
+      "title": "Parfait pour débuter",
+      "text": "Léger, il sèche vite et le prix est imbattable."
+    },
+    {
+      "author": "Thomas",
+      "rating": 4,
+      "date": "2026-10-18",
+      "title": "Taille grand",
+      "text": "Bon t-shirt mais je conseille de prendre une taille en dessous."
+    },
+    {
+      "author": "Hugo",
+      "rating": 3,
+      "date": "2026-07-30",
+      "title": "Bouloche un peu",
+      "text": "Confortable mais quelques bouloches après plusieurs lavages."
+    }
+  ]
+}

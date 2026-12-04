@@ -1,0 +1,150 @@
+{
+  "_demo": "Données réelles relevées sur decathlon.fr le 03/12/2026 : nom, marque, prix, note, nombre d'avis et photos (par coloris). Données SIMULÉES rédigées par l'équipe : textes, caractéristiques, tailles et avis détaillés (fiche officielle détaillée non accessible).",
+  "supermodelId": "305016",
+  "webLabel": "Vélo ville longue distance 500 cadre haut",
+  "brandLabel": "ELOPS",
+  "natureLabel": "vélo de ville",
+  "productNatureGroupLevel1": {
+    "id": "demo",
+    "label": "mobilité"
+  },
+  "productNatureGroupLevel2": {
+    "id": "demo",
+    "label": "Vélo"
+  },
+  "catchline": "Un vélo de ville confortable et équipé pour les trajets quotidiens de plusieurs kilomètres.",
+  "designedFor": "Les personnes qui se déplacent à vélo tous les jours sur des distances moyennes à longues.",
+  "description": "<p>Les personnes qui se déplacent à vélo tous les jours sur des distances moyennes à longues.</p>",
+  "functionalities": [
+    {
+      "functionalityTitle": "CONFORT",
+      "functionalityValue": "Position droite et selle confort pour les trajets quotidiens."
+    },
+    {
+      "functionalityTitle": "ÉQUIPEMENT",
+      "functionalityValue": "Garde-boue, porte-bagages et éclairage intégrés."
+    },
+    {
+      "functionalityTitle": "TRANSMISSION",
+      "functionalityValue": "Dérailleur pour s’adapter aux côtes de la ville."
+    },
+    {
+      "functionalityTitle": "FREINAGE",
+      "functionalityValue": "Freins efficaces par temps sec comme humide."
+    },
+    {
+      "functionalityTitle": "ENTRETIEN",
+      "functionalityValue": "Vérifier la pression des pneus et l’éclairage chaque semaine."
+    },
+    {
+      "functionalityTitle": "CHOISIR SA TAILLE",
+      "functionalityValue": "Taille de l’utilisateur :\nS : 155 - 170 cm\nM : 170 - 182 cm\nL : 182 - 195 cm"
+    }
+  ],
+  "productBenefits": [
+    {
+      "productBenefitLabel": "confort",
+      "productBenefitValue": "Position droite, selle confort"
+    },
+    {
+      "productBenefitLabel": "équipement",
+      "productBenefitValue": "Garde-boue, porte-bagages, éclairage"
+    },
+    {
+      "productBenefitLabel": "polyvalence",
+      "productBenefitValue": "Trajets quotidiens en ville"
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueLabel": "débutant"
+    },
+    {
+      "structurationTypeLabel": "type de cadre",
+      "structurationValueLabel": "cadre haut"
+    }
+  ],
+  "sports": [
+    {
+      "sportLabel": "vélo de ville"
+    }
+  ],
+  "careInstructions": [
+    {
+      "name": "Nettoyer à l’éponge, lubrifier la chaîne régulièrement."
+    }
+  ],
+  "guarantee": "2",
+  "reviews": {
+    "notation": 4.2,
+    "count": 251
+  },
+  "url": "p/velo-ville-longue-distance-500-cadre-haut/305016/c33m8526940",
+  "models": [
+    {
+      "modelId": "8526940",
+      "webLabel": "Vélo ville longue distance 500 cadre haut",
+      "colors": [
+        {
+          "colorId": "8526940",
+          "colorLabel": "unique",
+          "colorHexa": "#3B4A5A"
+        }
+      ],
+      "medias": {
+        "images": {
+          "product": [
+            {
+              "url": "https://contents.mediadecathlon.com/p2970025/k$805b672038bf836c0a8e8ed2952a3b62/picture.jpg"
+            }
+          ]
+        }
+      },
+      "url": "p/velo-ville-longue-distance-500-cadre-haut/305016/c33m8526940",
+      "skus": [
+        {
+          "size": "S",
+          "price": 449.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "M",
+          "price": 449.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "L",
+          "price": 449.99,
+          "availability": true,
+          "currency": "EUR"
+        }
+      ]
+    }
+  ],
+  "_simulatedReviews": [
+    {
+      "author": "Sophie",
+      "rating": 5,
+      "date": "2026-10-05",
+      "title": "Mon vélo du quotidien",
+      "text": "12 km par jour depuis 6 mois, confortable et fiable."
+    },
+    {
+      "author": "Karim",
+      "rating": 4,
+      "date": "2026-09-12",
+      "title": "Un peu lourd",
+      "text": "Très bien équipé mais lourd à monter dans les escaliers."
+    },
+    {
+      "author": "Élise",
+      "rating": 4,
+      "date": "2026-07-19",
+      "title": "Bon rapport qualité-prix",
+      "text": "Bien pour le prix, la selle demande un temps d’adaptation."
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "_demo": "Nom, marque, prix, note, nombre d'avis et photo relevés sur decathlon.fr le 03/12/2026. Textes et caractéristiques rédigés par l'équipe pour l'illustration (fiche officielle détaillée non accessible).",
+  "supermodelId": "368036",
+  "webLabel": "Montre connectée GPS multisport, Race S gris clair",
+  "brandLabel": "SUUNTO",
+  "natureLabel": "montre connectée GPS",
+  "productNatureGroupLevel1": {
+    "id": "demo",
+    "label": "électronique sport"
+  },
+  "productNatureGroupLevel2": {
+    "id": "demo",
+    "label": "Montres connectées"
+  },
+  "catchline": "Écran AMOLED, GPS double fréquence et cartes hors ligne : une montre multisport pour s'entraîner et s'orienter partout.",
+  "designedFor": "Les sportifs confirmés qui suivent précisément leur entraînement en running, trail, vélo et triathlon.",
+  "description": "<p>Les sportifs confirmés qui suivent précisément leur entraînement en running, trail, vélo et triathlon.</p>",
+  "functionalities": [
+    {
+      "functionalityTitle": "ÉCRAN",
+      "functionalityValue": "Écran AMOLED lumineux, lisible en plein soleil comme de nuit."
+    },
+    {
+      "functionalityTitle": "GPS",
+      "functionalityValue": "GPS double fréquence pour une trace précise, même en forêt ou entre les immeubles."
+    },
+    {
+      "functionalityTitle": "NAVIGATION",
+      "functionalityValue": "Cartes hors ligne et suivi d'itinéraire directement au poignet."
+    },
+    {
+      "functionalityTitle": "ALTITUDE",
+      "functionalityValue": "Altimètre barométrique pour un dénivelé fiable en trail et en montagne."
+    },
+    {
+      "functionalityTitle": "CARDIO",
+      "functionalityValue": "Mesure de la fréquence cardiaque au poignet, compatible ceinture cardio."
+    },
+    {
+      "functionalityTitle": "ENTRAÎNEMENT",
+      "functionalityValue": "Suivi de la charge d'entraînement et de la récupération."
+    },
+    {
+      "functionalityTitle": "MULTISPORT",
+      "functionalityValue": "Profils sportifs dédiés : running, trail, vélo, natation, triathlon."
+    },
+    {
+      "functionalityTitle": "COMMANDES",
+      "functionalityValue": "Couronne numérique et boutons pour naviguer avec des gants."
+    },
+    {
+      "functionalityTitle": "APPLICATION",
+      "functionalityValue": "Synchronisation des séances avec l'application mobile Suunto."
+    }
+  ],
+  "productBenefits": [
+    {
+      "productBenefitLabel": "précision GPS",
+      "productBenefitValue": "GPS double fréquence"
+    },
+    {
+      "productBenefitLabel": "navigation",
+      "productBenefitValue": "Cartes hors ligne au poignet"
+    },
+    {
+      "productBenefitLabel": "lisibilité",
+      "productBenefitValue": "Écran AMOLED lumineux"
+    },
+    {
+      "productBenefitLabel": "dénivelé",
+      "productBenefitValue": "Altimètre barométrique"
+    },
+    {
+      "productBenefitLabel": "polyvalence",
+      "productBenefitValue": "Running, trail, vélo, natation, triathlon"
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueLabel": "expert"
+    },
+    {
+      "structurationTypeLabel": "type d'écran",
+      "structurationValueLabel": "AMOLED"
+    },
+    {
+      "structurationTypeLabel": "GPS",
+      "structurationValueLabel": "double fréquence"
+    },
+    {
+      "structurationTypeLabel": "cartographie",
+      "structurationValueLabel": "cartes hors ligne"
+    },
+    {
+      "structurationTypeLabel": "cardio",
+      "structurationValueLabel": "au poignet"
+    }
+  ],
+  "sports": [
+    {
+      "sportLabel": "running"
+    },
+    {
+      "sportLabel": "trail"
+    },
+    {
+      "sportLabel": "cyclisme"
+    },
+    {
+      "sportLabel": "triathlon"
+    }
+  ],
+  "careInstructions": [
+    {
+      "name": "Rincer à l'eau douce après une baignade en mer ou en piscine, puis sécher avec un chiffon doux."
+    }
+  ],
+  "guarantee": "2",
+  "reviews": {
+    "notation": 4.6,
+    "count": 49
+  },
+  "models": [
+    {
+      "modelId": "8950438",
+      "webLabel": "Montre connectée GPS multisport, Race S gris clair",
+      "colors": [
+        {
+          "colorId": "demo",
+          "colorLabel": "gris clair",
+          "colorHexa": "#D9D6CF"
+        }
+      ],
+      "medias": {
+        "images": {
+          "product": [
+            {
+              "url": "https://contents.mediadecathlon.com/p2762483/k$c17c3a8fefa64e1a5f103a371ca8a5f4/picture.jpg"
+            }
+          ]
+        }
+      },
+      "skus": [
+        {
+          "size": "Taille unique",
+          "price": 299.99,
+          "availability": true,
+          "currency": "EUR"
+        }
+      ]
+    }
+  ],
+  "_simulatedReviews": [
+    {
+      "author": "Romain",
+      "rating": 5,
+      "date": "2026-11-05",
+      "title": "GPS précis",
+      "text": "Trace parfaite même en forêt, l’écran est superbe."
+    },
+    {
+      "author": "Agathe",
+      "rating": 4,
+      "date": "2026-10-17",
+      "title": "Complète",
+      "text": "Beaucoup de fonctions, il faut du temps pour tout comprendre."
+    },
+    {
+      "author": "Cyril",
+      "rating": 4,
+      "date": "2026-09-25",
+      "title": "Cartes au top",
+      "text": "Les cartes hors ligne m’ont sauvé en trail."
+    }
+  ],
+  "url": "p/montre-connectee-gps-multisport-race-s-gris-clair/368036/m8950438"
+}

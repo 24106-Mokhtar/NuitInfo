@@ -1,0 +1,355 @@
+{
+  "date": "2026-12-04T02:01:20.917Z",
+  "results": [
+    {
+      "group": "N1",
+      "name": "Gabarit de chaque produit (tableau)",
+      "ok": true,
+      "proof": "22 fiches ouvertes : {\"quick\":8,\"mid\":10,\"technical\":4}"
+    },
+    {
+      "group": "N1",
+      "name": "Chaussettes : lots 1/3/5, résistance, achat rapide, tutoiement",
+      "ok": true,
+      "proof": "3 lots ; lot ×5 → prix 5,69 € ; bloc résistance true ; bouton « Ajouter en 1 clic » ; « Ta taille » présent"
+    },
+    {
+      "group": "N1",
+      "name": "Vélo : onglets, géométrie, composants, atelier, ton expert",
+      "ok": true,
+      "proof": "onglets [\"CARACTÉRISTIQUES\",\"GÉOMÉTRIE\",\"COMPOSANTS\",\"ATELIER\",\"ENTRETIEN & GARANTIE\"] ; taille M surlignée dans la géométrie (1) ; 14 composants ; atelier : « Services et créneaux simulés pour la démonstration. 1. Choi… » ; flèche → onglet « Entretien & garantie » ; bouton « Configurer et ajouter au panier »"
+    },
+    {
+      "group": "N1",
+      "name": "Thème visuel différent par profil",
+      "ok": true,
+      "proof": "simple #c6ff3d/28px ; polyvalent #5b8cff/20px ; technique #ff7a1a/8px + grille labo (linear-gradient(rgba(255, 255,)"
+    },
+    {
+      "group": "N2",
+      "name": "Guide des tailles chaussettes (pointure) avec explication",
+      "ok": true,
+      "proof": "pointure 41 → « Ta taille : 39/42 Le calcul, étape par étape Je prends le 39/42… » ; explication étape par étape : true ; clic « Je prends le 39/42 » → sélectionnée : true"
+    },
+    {
+      "group": "N2",
+      "name": "Guide des tailles vélo (taille + entrejambe) avec explication",
+      "ok": true,
+      "proof": "178 cm / 83 cm → « Taille conseillée : M Le calcul, étape par étape Votre taille : 178 cm. Le tableau officiel indique 173–180 cm pour la taille M. Rapport entrejambe / taille = 0,47 (moyenne courante : 0,45 à 0,47). Hauteur de selle de dé… » (taille M)"
+    },
+    {
+      "group": "N2",
+      "name": "Accessoires recommandés contextuels (changent avec le terrain)",
+      "ok": true,
+      "proof": "gravel : [\"Pédales automatiques\",\"Kit tubeless (valves + liquide préventif)\",\"Stickers de protection du cadre\",\"Garde-boue\"] → pluie & boue : [\"Garde-boue\",\"Pédales automatiques\",\"Kit tubeless (valves + liquide préventif)\",\"Stickers de protection du cadre\"] ; raison affichée : « Garde-boue • La fiche indique : « Le cadre et la fourche sont compatibles avec garde boue  »"
+    },
+    {
+      "group": "N2",
+      "name": "Bloc Seconde vie / réparabilité",
+      "ok": true,
+      "proof": "réparabilité « Réparabilité 10/10 » ; reprise 374,00 € → état « Bon état » : 249,00 €"
+    },
+    {
+      "group": "N2",
+      "name": "Mise en situation terrain (le choix change le contenu)",
+      "ok": true,
+      "proof": "mission « 2 h de gravel sur chemins blancs, 40 km » → « 3 jours d'itinérance, sacoches chargées »"
+    },
+    {
+      "group": "N3",
+      "name": "HTML sémantique, 1 seul h1, titres sans saut, alt sur toutes les images",
+      "ok": true,
+      "proof": "7 pages : 1 h1, header/nav/main/footer, aucun saut de niveau, 100 % des img avec alt"
+    },
+    {
+      "group": "N3",
+      "name": "Lien « Aller au contenu » (1re tabulation) + focus visible",
+      "ok": true,
+      "proof": "1re tabulation : « Aller au contenu » visible (top 8) ; Entrée → focus sur #contenu ; anneau suivant : solid 3px rgb(198, 255, 61)"
+    },
+    {
+      "group": "N3",
+      "name": "Clavier : panier (Entrée ouvre, Échap ferme, focus rendu)",
+      "ok": true,
+      "proof": "Entrée → ouvert=true ; Échap → fermé=true ; focus revenu sur le bouton panier=true"
+    },
+    {
+      "group": "N3",
+      "name": "Clavier : achat complet sans souris (taille, ajout, quantité)",
+      "ok": true,
+      "proof": "taille 39/42 au clavier → ajout → tiroir ouvert=true → « + » au clavier → quantité 2"
+    },
+    {
+      "group": "N3",
+      "name": "Clavier : visionneuse photo, ajout rapide, niveau IA, barre d’accessibilité",
+      "ok": true,
+      "proof": "visionneuse Entrée/Échap=true/true ; niveau expert → flèche gauche → intermediaire ; Alt+Maj+A ouvre=true, Échap ferme=true ; ajout rapide (taille choisie au clavier) → panier ouvert=true"
+    },
+    {
+      "group": "N3",
+      "name": "Contrastes et règles WCAG A/AA (axe-core), mode sombre",
+      "ok": true,
+      "proof": "0 violation sur 7 pages"
+    },
+    {
+      "group": "N3",
+      "name": "Contrastes et règles WCAG A/AA (axe-core), mode clair",
+      "ok": true,
+      "proof": "0 violation sur 7 pages"
+    },
+    {
+      "group": "N3",
+      "name": "Lecture épurée (blocs secondaires masqués, animations coupées)",
+      "ok": true,
+      "proof": "10 blocs secondaires visibles → 0 ; data-calm=true, data-motion=reduce ; bandeau de retour=true"
+    },
+    {
+      "group": "N3",
+      "name": "Synthèse vocale (lecture / pause / arrêt)",
+      "ok": true,
+      "proof": "speechSynthesis=true, voix françaises=3 ; après clic : parle=true ; boutons « Mettre en pause / Arrêter » ; après Pause : {\"speaking\":true,\"paused\":true} ; message d’erreur affiché=false"
+    },
+    {
+      "group": "N3",
+      "name": "Typographie : taille, interlignage, police dyslexie",
+      "ok": true,
+      "proof": "taille 16px → 20px ; interligne paragraphe 35px ; police « openDyslexic, \"openDyslexic Fallback\", \" »"
+    },
+    {
+      "group": "N3",
+      "name": "prefers-reduced-motion respecté",
+      "ok": true,
+      "proof": "bande des sports : animation=none, copie=none ; photos flottantes : durée 1e-05s ; apparitions au scroll toutes visibles=true"
+    },
+    {
+      "group": "N3",
+      "name": "Préférences sauvegardées (rechargement)",
+      "ok": true,
+      "proof": "après rechargement : data-font-step=1, data-calm=true ; stockage {\"calm\":true,\"reduceMotion\":false,\"fontStep\":1,\"lineSpacing\":\"normal\",\"dyslexia\":false,\"sp"
+    },
+    {
+      "group": "N4",
+      "name": "Sélecteur Débutant / Intermédiaire / Expert",
+      "ok": true,
+      "proof": "[\"Débutant\",\"Intermédiaire\",\"Expert\"]"
+    },
+    {
+      "group": "N4",
+      "name": "/api/adapt réécrit selon le niveau",
+      "ok": true,
+      "proof": "{\"debutant\":{\"status\":200,\"title\":\"Vélo gravel : l’essentiel\",\"points\":4,\"sections\":0,\"source\":\"repli\"},\"intermediaire\":{\"status\":200,\"title\":\"Vélo gravel : ce qu’il faut savoir\",\"points\":5,\"sections\":1,\"source\":\"repli\"},\"expert\":{\"status\":200,\"title\":\"Vélo gravel SRAM Apex 1x12v, GRVL AF Beige : fiche technique\",\"points\":5,\"sections\":16,\"source\":\"repli\"}}"
+    },
+    {
+      "group": "N4",
+      "name": "Description de la page réécrite au changement de niveau (UI)",
+      "ok": true,
+      "proof": "Expert « Vélo gravel SRAM Apex 1x12v, GRVL AF Beige : fiche technique » → Débutant « Vélo gravel : l’essentiel » ; badge « Généré automatiquement depuis les données (sans IA) »"
+    },
+    {
+      "group": "N4",
+      "name": "/api/reviews : thèmes, %, points forts/faibles, avis mis en avant",
+      "ok": true,
+      "proof": "thèmes Confort 33 %, Solidité & durabilité 33 %, Taille & ajustement 33 %, Rapport qualité-prix 33 % ; forts 2 ; faibles 2 ; mis en avant 2 ; source repli"
+    },
+    {
+      "group": "N4",
+      "name": "Clé API jamais exposée côté client",
+      "ok": true,
+      "proof": "21 scripts JS téléchargés et inspectés : aucune trace de LLM_API_KEY / LLM_URL / Bearer ; HTML propre=true ; le navigateur n’envoie que {slug, level}"
+    },
+    {
+      "group": "N4",
+      "name": "Sans clé API : texte de repli, pas de crash",
+      "ok": "IA non configurée sur ce serveur : texte généré automatiquement à partir de la fiche.",
+      "proof": "HTTP 200, source=repli, notice « IA non configurée sur ce serveur : texte généré automatiquement à partir de la fiche. »"
+    },
+    {
+      "group": "N4",
+      "name": "États de chargement et gestion des erreurs (API en panne simulée)",
+      "ok": true,
+      "proof": "pendant l’attente : badge « L’IA adapte le contenu… », aria-busy, texte déjà affiché « Sac à dos de randonnée : ce qu’il faut savoir » ; après HTTP 500 : message d’erreur + repli « Sac à dos de randonnée : ce qu’il faut savoir »"
+    },
+    {
+      "group": "N4",
+      "name": "Validation des entrées de l’API (400/404/413)",
+      "ok": true,
+      "proof": "{\"slugInconnu\":404,\"niveauInvalide\":400,\"pasJson\":400,\"tropLong\":413}"
+    },
+    {
+      "group": "CAT",
+      "name": "Toutes les photos réelles se chargent (aucune cassée), aucun emoji",
+      "ok": true,
+      "proof": "22 cartes, 22 photos principales chargées, 0 cassée, hôtes contents.mediadecathlon.com ; emoji trouvés sur : aucune page"
+    },
+    {
+      "group": "CAT",
+      "name": "Filtres, tri, recherche, compteur, URL",
+      "ok": true,
+      "proof": "Vélo → 04 produits trouvés ; catégorie → 01 produit trouvé ; prix 100–500 → 06 produits trouvés (399,99 €, 449,99 €, 149,99 €, 349,99 €, 134,99 €, 299,99 €) ; complexité Simple → 08 produits trouvés ; tri prix ↑ correct=true ; recherche « gourde » → 01 produit trouvé ; URL ?q=gourde&complexite=simple&tri=prix-asc ; URL partagée ?sport=velo&complexite=technique → 01 produit trouvé, pastille Vélo active=true"
+    },
+    {
+      "group": "CAT",
+      "name": "Pages par sport, fil d’Ariane, produits similaires",
+      "ok": true,
+      "proof": "/sports/running 200 (4 produits), /sports/velo 200 (4 produits), /sports/randonnee 200 (4 produits), /sports/football 200 (3 produits), /sports/sports-nautiques 200 (3 produits), /sports/fitness 200 (3 produits), /sports/raquette 200 (1 produits) ; fil d’Ariane Accueil > Vélo > Casques > Casque vélo route ROADR 500 (aria-current) ; 3 produits similaires"
+    },
+    {
+      "group": "CAT",
+      "name": "Panier : ajout, quantités, suppression, total, sauvegarde",
+      "ok": true,
+      "proof": "total ×2 = 7,58 €, ×1 = 3,79 € ; après rechargement : compteur « Panier : 2 articles », 2 lignes ; suppression → 1 ligne"
+    },
+    {
+      "group": "QG",
+      "name": "Responsive 375 / 768 / 1440 px (captures, aucun débordement)",
+      "ok": true,
+      "proof": "12 combinaisons page × largeur, 0 px de débordement horizontal, captures responsive-*.png"
+    },
+    {
+      "group": "QG",
+      "name": "Aucun lien mort (liens internes de toutes les pages)",
+      "ok": true,
+      "proof": "64 URL internes parcourues, liens morts : aucun"
+    },
+    {
+      "group": "QG",
+      "name": "Aucune erreur dans la console (toutes les pages visitées)",
+      "ok": true,
+      "proof": "aucune erreur console pendant tout l’audit (hors 404 volontaire)"
+    }
+  ],
+  "profileTable": [
+    {
+      "slug": "ballon-football",
+      "profile": "quick",
+      "score": "?",
+      "title": "Ballon de football cousu machine TRAINING BALL tai"
+    },
+    {
+      "slug": "bidon-velo",
+      "profile": "quick",
+      "score": "0",
+      "title": "Bidon vélo SoftFlow M 650ml"
+    },
+    {
+      "slug": "casque-velo",
+      "profile": "mid",
+      "score": "?",
+      "title": "Casque vélo route ROADR 500"
+    },
+    {
+      "slug": "chaussettes-running",
+      "profile": "mid",
+      "score": "?",
+      "title": "Chaussettes de running KIPRUN Run900 Strap"
+    },
+    {
+      "slug": "chaussettes",
+      "profile": "quick",
+      "score": "?",
+      "title": "Chaussettes de sport hautes rs 100"
+    },
+    {
+      "slug": "chaussures-football",
+      "profile": "mid",
+      "score": "1",
+      "title": "Chaussures de football Viralto III FG"
+    },
+    {
+      "slug": "chaussures-running",
+      "profile": "mid",
+      "score": "?",
+      "title": "Chaussures de running homme, Run Active"
+    },
+    {
+      "slug": "combinaison-neoprene",
+      "profile": "technical",
+      "score": "6",
+      "title": "Combinaison surf 500 backzip néoprène 4/3 mm homme"
+    },
+    {
+      "slug": "gourde",
+      "profile": "quick",
+      "score": "?",
+      "title": "Gourde alu 1L avec bouchon instantané, composée à "
+    },
+    {
+      "slug": "halteres",
+      "profile": "quick",
+      "score": "?",
+      "title": "Paire d'haltères fitness 2*3 kg, fonte en partie r"
+    },
+    {
+      "slug": "kayak-gonflable",
+      "profile": "mid",
+      "score": "?",
+      "title": "Canoë kayak gonflable 2/3 places - Tribord 100+ Bl"
+    },
+    {
+      "slug": "lunettes-natation",
+      "profile": "mid",
+      "score": "1",
+      "title": "Lunettes de natation Spirit Pola gris polarisées n"
+    },
+    {
+      "slug": "montre-gps",
+      "profile": "technical",
+      "score": "5",
+      "title": "Montre connectée GPS multisport, Race S gris clair"
+    },
+    {
+      "slug": "protege-tibias",
+      "profile": "quick",
+      "score": "?",
+      "title": "Protège-tibias de football adulte F100"
+    },
+    {
+      "slug": "sac-a-dos",
+      "profile": "mid",
+      "score": "?",
+      "title": "Sac à dos de randonnée ventilé 25L, MH500"
+    },
+    {
+      "slug": "sac-couchage",
+      "profile": "mid",
+      "score": "?",
+      "title": "Sac de couchage de trekking 0°C, MT500"
+    },
+    {
+      "slug": "tapis-yoga",
+      "profile": "quick",
+      "score": "-1",
+      "title": "Tapis de yoga débutant adhérence et confort 5mm"
+    },
+    {
+      "slug": "tente-trekking",
+      "profile": "mid",
+      "score": "2",
+      "title": "Tente de trekking 2 places autoportante, Trek 500"
+    },
+    {
+      "slug": "tshirt-running",
+      "profile": "quick",
+      "score": "-1",
+      "title": "T-shirt de running respirant Homme - KIPRUN Run 50"
+    },
+    {
+      "slug": "velo-appartement",
+      "profile": "technical",
+      "score": "5",
+      "title": "Vélo d'appartement connecté et auto-alimenté, EB90"
+    },
+    {
+      "slug": "velo-ville",
+      "profile": "mid",
+      "score": "4",
+      "title": "Vélo ville longue distance 500 cadre haut"
+    },
+    {
+      "slug": "velo",
+      "profile": "technical",
+      "score": "?",
+      "title": "VÉLO GRAVEL SRAM APEX 1X12V, GRVL AF BEIGE"
+    }
+  ]
+}

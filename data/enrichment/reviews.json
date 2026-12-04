@@ -1,0 +1,49 @@
+{
+  "_source": "AVIS SIMULÉS pour la démo, pour les produits dont le JSON officiel ne contient que la note et le nombre d'avis (pas le texte).",
+  "chaussettes": [
+    {
+      "author": "Morgane",
+      "rating": 5,
+      "date": "2026-10-04",
+      "title": "Confortables",
+      "text": "Très agréables en match de badminton, aucune irritation."
+    },
+    {
+      "author": "Vincent",
+      "rating": 4,
+      "date": "2026-09-16",
+      "title": "Taille correcte",
+      "text": "Je chausse du 42, la taille 39/42 est parfaite."
+    },
+    {
+      "author": "Yasmine",
+      "rating": 3,
+      "date": "2026-08-09",
+      "title": "S’usent au talon",
+      "text": "Bon prix mais un trou au talon après quelques mois."
+    }
+  ],
+  "velo": [
+    {
+      "author": "Fabien",
+      "rating": 5,
+      "date": "2026-10-28",
+      "title": "Polyvalent",
+      "text": "Route le week-end, chemins blancs le dimanche : il fait tout."
+    },
+    {
+      "author": "Hélène",
+      "rating": 4,
+      "date": "2026-09-21",
+      "title": "Bien choisir sa taille",
+      "text": "Entre S et M, j’ai pris S comme conseillé, très maniable."
+    },
+    {
+      "author": "Quentin",
+      "rating": 4,
+      "date": "2026-08-17",
+      "title": "Excellent rapport qualité-prix",
+      "text": "Transmission SRAM au top pour ce prix, pédales à changer."
+    }
+  ]
+}

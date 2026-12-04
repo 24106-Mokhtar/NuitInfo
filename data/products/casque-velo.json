@@ -1,0 +1,183 @@
+{
+  "_demo": "Données réelles relevées sur decathlon.fr le 03/12/2026 : nom, marque, prix, note, nombre d'avis et photos (par coloris). Données SIMULÉES rédigées par l'équipe : textes, caractéristiques, tailles et avis détaillés (fiche officielle détaillée non accessible).",
+  "supermodelId": "300818",
+  "webLabel": "Casque vélo route ROADR 500",
+  "brandLabel": "VAN RYSEL",
+  "natureLabel": "casque vélo",
+  "productNatureGroupLevel1": {
+    "id": "demo",
+    "label": "cycle"
+  },
+  "productNatureGroupLevel2": {
+    "id": "demo",
+    "label": "Casques"
+  },
+  "catchline": "Léger et bien ventilé, il protège sur la route comme sur les trajets du quotidien.",
+  "designedFor": "Les cyclistes sur route qui veulent un casque léger, ventilé et facile à régler.",
+  "description": "<p>Les cyclistes sur route qui veulent un casque léger, ventilé et facile à régler.</p>",
+  "functionalities": [
+    {
+      "functionalityTitle": "PROTECTION",
+      "functionalityValue": "Coque en polycarbonate moulée sur la mousse."
+    },
+    {
+      "functionalityTitle": "VENTILATION",
+      "functionalityValue": "Nombreuses aérations pour évacuer la chaleur."
+    },
+    {
+      "functionalityTitle": "RÉGLAGE",
+      "functionalityValue": "Molette de serrage à l’arrière pour ajuster le tour de tête."
+    },
+    {
+      "functionalityTitle": "CONFORT",
+      "functionalityValue": "Mousses intérieures amovibles et lavables."
+    }
+  ],
+  "productBenefits": [
+    {
+      "productBenefitLabel": "protection",
+      "productBenefitValue": "Coque moulée sur la mousse"
+    },
+    {
+      "productBenefitLabel": "ventilation",
+      "productBenefitValue": "Nombreuses aérations"
+    },
+    {
+      "productBenefitLabel": "réglage",
+      "productBenefitValue": "Molette de serrage"
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueLabel": "tous niveaux"
+    },
+    {
+      "structurationTypeLabel": "norme",
+      "structurationValueLabel": "EN 1078"
+    }
+  ],
+  "sports": [
+    {
+      "sportLabel": "cyclisme"
+    }
+  ],
+  "careInstructions": [
+    {
+      "name": "Nettoyer à l’eau tiède savonneuse. Remplacer le casque après un choc."
+    }
+  ],
+  "guarantee": "2",
+  "reviews": {
+    "notation": 4.8,
+    "count": 4236
+  },
+  "url": "p/casque-velo-route-roadr-500-blanc/300818/c227c344m8500016",
+  "models": [
+    {
+      "modelId": "8500016",
+      "webLabel": "Casque vélo route ROADR 500 blanc",
+      "colors": [
+        {
+          "colorId": "8500016",
+          "colorLabel": "blanc",
+          "colorHexa": "#F4F4F4"
+        }
+      ],
+      "medias": {
+        "images": {
+          "product": [
+            {
+              "url": "https://contents.mediadecathlon.com/p3096675/k$d66116b4b711c7c7ffdbf6a164e3a64f/picture.jpg"
+            }
+          ]
+        }
+      },
+      "url": "p/casque-velo-route-roadr-500-blanc/300818/c227c344m8500016",
+      "skus": [
+        {
+          "size": "S",
+          "price": 44.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "M",
+          "price": 44.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "L",
+          "price": 44.99,
+          "availability": true,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "modelId": "8500015",
+      "webLabel": "Casque vélo route ROADR 500 jaune fluo",
+      "colors": [
+        {
+          "colorId": "8500015",
+          "colorLabel": "jaune fluo",
+          "colorHexa": "#E3F23A"
+        }
+      ],
+      "medias": {
+        "images": {
+          "product": [
+            {
+              "url": "https://contents.mediadecathlon.com/p3096646/k$e02c5779baf325986571ee4cc0d029f9/picture.jpg"
+            }
+          ]
+        }
+      },
+      "url": "p/casque-velo-route-roadr-500-jaune-fluo/300818/c132m8500015",
+      "skus": [
+        {
+          "size": "S",
+          "price": 44.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "M",
+          "price": 44.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "L",
+          "price": 44.99,
+          "availability": true,
+          "currency": "EUR"
+        }
+      ]
+    }
+  ],
+  "_simulatedReviews": [
+    {
+      "author": "Antoine",
+      "rating": 5,
+      "date": "2026-10-21",
+      "title": "Léger et aéré",
+      "text": "On l’oublie sur la tête, même en plein été."
+    },
+    {
+      "author": "Claire",
+      "rating": 4,
+      "date": "2026-09-30",
+      "title": "Bien choisir sa taille",
+      "text": "Mesurez votre tour de tête, j’ai dû échanger pour la taille au-dessus."
+    },
+    {
+      "author": "Yanis",
+      "rating": 5,
+      "date": "2026-08-02",
+      "title": "Rapport qualité-prix",
+      "text": "Pour 45 € c’est un très bon casque."
+    }
+  ]
+}

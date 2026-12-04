@@ -1,0 +1,245 @@
+{
+  "_demo": "Données réelles relevées sur decathlon.fr le 03/12/2026 : nom, marque, prix, note, nombre d'avis et photos (par coloris). Données SIMULÉES rédigées par l'équipe : textes, caractéristiques, tailles et avis détaillés (fiche officielle détaillée non accessible).",
+  "supermodelId": "376248",
+  "webLabel": "Chaussures de football Viralto III FG",
+  "brandLabel": "KIPSTA",
+  "natureLabel": "chaussures de football",
+  "productNatureGroupLevel1": {
+    "id": "demo",
+    "label": "sports collectifs"
+  },
+  "productNatureGroupLevel2": {
+    "id": "demo",
+    "label": "Chaussures à crampons"
+  },
+  "catchline": "Une chaussure à crampons pour terrain sec, pensée pour un bon toucher de balle.",
+  "designedFor": "Les joueurs réguliers qui jouent sur terrain naturel sec.",
+  "description": "<p>Les joueurs réguliers qui jouent sur terrain naturel sec.</p>",
+  "functionalities": [
+    {
+      "functionalityTitle": "ACCROCHE",
+      "functionalityValue": "Semelle à crampons moulés pour terrain sec (FG)."
+    },
+    {
+      "functionalityTitle": "TOUCHER DE BALLE",
+      "functionalityValue": "Tige fine pour bien sentir le ballon."
+    },
+    {
+      "functionalityTitle": "MAINTIEN",
+      "functionalityValue": "Col chaussette qui enveloppe la cheville."
+    },
+    {
+      "functionalityTitle": "CONFORT",
+      "functionalityValue": "Semelle intérieure amortissante."
+    }
+  ],
+  "productBenefits": [
+    {
+      "productBenefitLabel": "accroche",
+      "productBenefitValue": "Crampons moulés terrain sec"
+    },
+    {
+      "productBenefitLabel": "toucher de balle",
+      "productBenefitValue": "Tige fine"
+    },
+    {
+      "productBenefitLabel": "maintien",
+      "productBenefitValue": "Col chaussette"
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueLabel": "tous niveaux"
+    },
+    {
+      "structurationTypeLabel": "type de terrain",
+      "structurationValueLabel": "terrain sec (FG)"
+    }
+  ],
+  "sports": [
+    {
+      "sportLabel": "football"
+    }
+  ],
+  "careInstructions": [
+    {
+      "name": "Brosser la boue après le match, sécher à l’air libre loin d’un radiateur."
+    }
+  ],
+  "guarantee": "2",
+  "reviews": {
+    "notation": 4.5,
+    "count": 58
+  },
+  "url": "p/chaussures-de-football-viralto-iii-fg-orange/376248/c126m8977785",
+  "models": [
+    {
+      "modelId": "8977785",
+      "webLabel": "Chaussures de football Viralto III FG orange",
+      "colors": [
+        {
+          "colorId": "8977785",
+          "colorLabel": "orange",
+          "colorHexa": "#F2722B"
+        }
+      ],
+      "medias": {
+        "images": {
+          "product": [
+            {
+              "url": "https://contents.mediadecathlon.com/p3095996/k$b7ab717760351c9b4b057ad746836d68/picture.jpg"
+            }
+          ]
+        }
+      },
+      "url": "p/chaussures-de-football-viralto-iii-fg-orange/376248/c126m8977785",
+      "skus": [
+        {
+          "size": "39",
+          "price": 29.99,
+          "availability": true,
+          "currency": "EUR",
+          "previousPrice": 44.99,
+          "discountRate": 33
+        },
+        {
+          "size": "40",
+          "price": 29.99,
+          "availability": true,
+          "currency": "EUR",
+          "previousPrice": 44.99,
+          "discountRate": 33
+        },
+        {
+          "size": "41",
+          "price": 29.99,
+          "availability": true,
+          "currency": "EUR",
+          "previousPrice": 44.99,
+          "discountRate": 33
+        },
+        {
+          "size": "42",
+          "price": 29.99,
+          "availability": true,
+          "currency": "EUR",
+          "previousPrice": 44.99,
+          "discountRate": 33
+        },
+        {
+          "size": "43",
+          "price": 29.99,
+          "availability": true,
+          "currency": "EUR",
+          "previousPrice": 44.99,
+          "discountRate": 33
+        },
+        {
+          "size": "44",
+          "price": 29.99,
+          "availability": true,
+          "currency": "EUR",
+          "previousPrice": 44.99,
+          "discountRate": 33
+        },
+        {
+          "size": "45",
+          "price": 29.99,
+          "availability": true,
+          "currency": "EUR",
+          "previousPrice": 44.99,
+          "discountRate": 33
+        }
+      ]
+    },
+    {
+      "modelId": "8980047",
+      "webLabel": "Chaussures de football Viralto III FG noir",
+      "colors": [
+        {
+          "colorId": "8980047",
+          "colorLabel": "noir",
+          "colorHexa": "#1D1D1B"
+        }
+      ],
+      "medias": {
+        "images": {
+          "product": [
+            {
+              "url": "https://contents.mediadecathlon.com/p3095948/k$edc2ec5d6ce6342c0f69e030eccf88be/picture.jpg"
+            }
+          ]
+        }
+      },
+      "url": "p/chaussures-de-football-viralto-iii-fg/376248/c1m8980047",
+      "skus": [
+        {
+          "size": "39",
+          "price": 44.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "40",
+          "price": 44.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "41",
+          "price": 44.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "42",
+          "price": 44.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "43",
+          "price": 44.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "44",
+          "price": 44.99,
+          "availability": true,
+          "currency": "EUR"
+        },
+        {
+          "size": "45",
+          "price": 44.99,
+          "availability": true,
+          "currency": "EUR"
+        }
+      ]
+    }
+  ],
+  "_simulatedReviews": [
+    {
+      "author": "Lucas",
+      "rating": 5,
+      "date": "2026-10-26",
+      "title": "Super toucher",
+      "text": "Le toucher de balle est excellent pour ce prix."
+    },
+    {
+      "author": "Adrien",
+      "rating": 3,
+      "date": "2026-09-22",
+      "title": "Taillent petit",
+      "text": "Prendre une demi-pointure au-dessus."
+    },
+    {
+      "author": "Samir",
+      "rating": 4,
+      "date": "2026-08-29",
+      "title": "Bon maintien",
+      "text": "Bon maintien, un peu raides les premiers matchs."
+    }
+  ]
+}

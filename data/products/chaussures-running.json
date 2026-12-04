@@ -1,0 +1,153 @@
+{
+  "_demo": "Produit d'illustration ajouté par l'équipe pour montrer que le système est générique. Format identique aux JSON Decathlon, mais les valeurs ne proviennent pas du catalogue officiel.",
+  "supermodelId": "DEMO-RUN-01",
+  "webLabel": "Chaussures de running homme, Run Active",
+  "brandLabel": "KIPRUN",
+  "natureLabel": "chaussures de running",
+  "productNatureGroupLevel1": {
+    "id": "demo",
+    "label": "chaussures"
+  },
+  "productNatureGroupLevel2": {
+    "id": "demo",
+    "label": "Chaussures de running"
+  },
+  "catchline": "Un amorti confortable pour courir régulièrement, sur route comme sur chemin roulant.",
+  "designedFor": "Les coureurs qui pratiquent 1 à 3 fois par semaine jusqu'à 10 km.",
+  "description": "<p>Les coureurs qui pratiquent 1 à 3 fois par semaine jusqu'à 10 km.</p>",
+  "functionalities": [
+    {
+      "functionalityTitle": "AMORTI",
+      "functionalityValue": "Semelle intermédiaire en mousse EVA sur toute la longueur."
+    },
+    {
+      "functionalityTitle": "ACCROCHE",
+      "functionalityValue": "Semelle extérieure en caoutchouc sur les zones d'appui."
+    },
+    {
+      "functionalityTitle": "RESPIRABILITÉ",
+      "functionalityValue": "Tige en mesh aéré."
+    }
+  ],
+  "productBenefits": [
+    {
+      "productBenefitLabel": "amorti",
+      "productBenefitValue": "Mousse EVA sur toute la longueur"
+    },
+    {
+      "productBenefitLabel": "respirabilité",
+      "productBenefitValue": "Tige en mesh aéré"
+    },
+    {
+      "productBenefitLabel": "adhérence",
+      "productBenefitValue": "Caoutchouc sur les zones d'appui"
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueLabel": "débutant"
+    },
+    {
+      "structurationTypeLabel": "drop",
+      "structurationValueLabel": "10 mm"
+    },
+    {
+      "structurationTypeLabel": "terrain",
+      "structurationValueLabel": "route"
+    }
+  ],
+  "sports": [
+    {
+      "sportLabel": "running"
+    }
+  ],
+  "careInstructions": [
+    {
+      "name": "Nettoyer à l'eau tiède avec une brosse souple. Ne pas mettre en machine."
+    }
+  ],
+  "guarantee": "2",
+  "communicationWeight": "0.29 kg",
+  "reviews": {
+    "notation": 4.3,
+    "count": 520
+  },
+  "models": [
+    {
+      "modelId": "DEMO-RUN-01-BLEU",
+      "webLabel": "Chaussures de running homme, Run Active bleu",
+      "colors": [
+        {
+          "colorId": "demo",
+          "colorLabel": "bleu",
+          "colorHexa": "#1F4E8C"
+        }
+      ],
+      "skus": [
+        {
+          "size": "40",
+          "price": 59.99,
+          "availability": true
+        },
+        {
+          "size": "41",
+          "price": 59.99,
+          "availability": true
+        },
+        {
+          "size": "42",
+          "price": 59.99,
+          "availability": true
+        },
+        {
+          "size": "43",
+          "price": 59.99,
+          "availability": false
+        },
+        {
+          "size": "44",
+          "price": 59.99,
+          "availability": true
+        },
+        {
+          "size": "45",
+          "price": 59.99,
+          "availability": true
+        }
+      ],
+      "medias": {
+        "images": {
+          "product": [
+            {
+              "url": "https://contents.mediadecathlon.com/p3171559/k$0682b0c4e2652178edb7a4ceb45e8cdf/picture.jpg?format=auto&f=640x0"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "_simulatedReviews": [
+    {
+      "author": "Océane",
+      "rating": 5,
+      "date": "2026-10-12",
+      "title": "Bon amorti",
+      "text": "Parfaites pour mes 3 sorties de 5 km par semaine."
+    },
+    {
+      "author": "Bruno",
+      "rating": 3,
+      "date": "2026-09-05",
+      "title": "Usure rapide",
+      "text": "Confortables mais la semelle s’use vite sur bitume."
+    },
+    {
+      "author": "Lina",
+      "rating": 4,
+      "date": "2026-08-01",
+      "title": "Taillent normalement",
+      "text": "Ma pointure habituelle convient parfaitement."
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "_demo": "Données réelles relevées sur decathlon.fr le 03/12/2026 : nom, marque, prix, note, nombre d'avis et photos (par coloris). Données SIMULÉES rédigées par l'équipe : textes, caractéristiques, tailles et avis détaillés (fiche officielle détaillée non accessible).",
+  "supermodelId": "353060",
+  "webLabel": "Sac à dos de randonnée ventilé 25L, MH500",
+  "brandLabel": "QUECHUA",
+  "natureLabel": "sac à dos de randonnée",
+  "productNatureGroupLevel1": {
+    "id": "demo",
+    "label": "randonnée"
+  },
+  "productNatureGroupLevel2": {
+    "id": "demo",
+    "label": "Sacs à dos"
+  },
+  "catchline": "Un dos ventilé pour randonner à la journée sans avoir le dos trempé.",
+  "designedFor": "Les randonneurs à la journée qui veulent un sac confortable et ventilé.",
+  "description": "<p>Les randonneurs à la journée qui veulent un sac confortable et ventilé.</p>",
+  "functionalities": [
+    {
+      "functionalityTitle": "VENTILATION",
+      "functionalityValue": "Dos filet tendu qui laisse circuler l’air."
+    },
+    {
+      "functionalityTitle": "RANGEMENTS",
+      "functionalityValue": "Poches latérales et poche frontale pour l’essentiel."
+    },
+    {
+      "functionalityTitle": "CONFORT",
+      "functionalityValue": "Bretelles et ceinture rembourrées."
+    },
+    {
+      "functionalityTitle": "PROTECTION",
+      "functionalityValue": "Housse de pluie intégrée."
+    }
+  ],
+  "productBenefits": [
+    {
+      "productBenefitLabel": "ventilation",
+      "productBenefitValue": "Dos filet tendu"
+    },
+    {
+      "productBenefitLabel": "confort",
+      "productBenefitValue": "Bretelles rembourrées"
+    },
+    {
+      "productBenefitLabel": "imperméabilité",
+      "productBenefitValue": "Housse de pluie intégrée"
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueLabel": "tous niveaux"
+    },
+    {
+      "structurationTypeLabel": "volume",
+      "structurationValueLabel": "25 L"
+    }
+  ],
+  "sports": [
+    {
+      "sportLabel": "randonnée"
+    }
+  ],
+  "careInstructions": [
+    {
+      "name": "Nettoyer à la main à l’eau froide. Sécher à l’air libre."
+    }
+  ],
+  "guarantee": "2",
+  "reviews": {
+    "notation": 4.7,
+    "count": 2352
+  },
+  "url": "p/sac-a-dos-de-randonnee-ventile-25l-mh500-bleu/353060/c188m8916234",
+  "models": [
+    {
+      "modelId": "8916234",
+      "webLabel": "Sac à dos de randonnée ventilé 25L, MH500 bleu",
+      "colors": [
+        {
+          "colorId": "8916234",
+          "colorLabel": "bleu",
+          "colorHexa": "#2F6DB5"
+        }
+      ],
+      "medias": {
+        "images": {
+          "product": [
+            {
+              "url": "https://contents.mediadecathlon.com/p2861500/k$22315974f819c04ce8b07dd141f7beaa/picture.jpg"
+            }
+          ]
+        }
+      },
+      "url": "p/sac-a-dos-de-randonnee-ventile-25l-mh500-bleu/353060/c188m8916234",
+      "skus": [
+        {
+          "size": "25 L",
+          "price": 49.99,
+          "availability": true,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "modelId": "8920370",
+      "webLabel": "Sac à dos de randonnée ventilé 25L, MH500 violet",
+      "colors": [
+        {
+          "colorId": "8920370",
+          "colorLabel": "violet",
+          "colorHexa": "#6B4C9A"
+        }
+      ],
+      "medias": {
+        "images": {
+          "product": [
+            {
+              "url": "https://contents.mediadecathlon.com/p2861781/k$c4aef0b8e8a5a2db24899fe8630ae95b/picture.jpg"
+            }
+          ]
+        }
+      },
+      "url": "p/sac-a-dos-de-randonnee-ventile-25l-mh500-violet/353060/c89m8920370",
+      "skus": [
+        {
+          "size": "25 L",
+          "price": 49.99,
+          "availability": true,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "modelId": "8912493",
+      "webLabel": "Sac à dos de randonnée ventilé 25L, MH500 vert",
+      "colors": [
+        {
+          "colorId": "8912493",
+          "colorLabel": "vert",
+          "colorHexa": "#4E8A5B"
+        }
+      ],
+      "medias": {
+        "images": {
+          "product": [
+            {
+              "url": "https://contents.mediadecathlon.com/p2861657/k$2ea871ecc74ef18c331fbef672d3159e/picture.jpg"
+            }
+          ]
+        }
+      },
+      "url": "p/sac-a-dos-de-randonnee-ventile-25l-mh500-vert/353060/c386m8912493",
+      "skus": [
+        {
+          "size": "25 L",
+          "price": 49.99,
+          "availability": true,
+          "currency": "EUR"
+        }
+      ]
+    }
+  ],
+  "_simulatedReviews": [
+    {
+      "author": "Bastien",
+      "rating": 5,
+      "date": "2026-10-11",
+      "title": "Dos au sec",
+      "text": "Le dos ventilé change tout en été."
+    },
+    {
+      "author": "Amandine",
+      "rating": 4,
+      "date": "2026-09-03",
+      "title": "Bien pensé",
+      "text": "Plein de poches, mais un peu juste pour un pique-nique à deux."
+    },
+    {
+      "author": "Olivier",
+      "rating": 5,
+      "date": "2026-07-14",
+      "title": "Solide",
+      "text": "Deux saisons de rando, aucune couture qui lâche."
+    }
+  ]
+}
