@@ -134,7 +134,7 @@ export default function CartDrawer() {
               <p className="text-caption text-muted">Livraison calculée à l&apos;étape suivante. Démonstration : aucun paiement réel.</p>
               <button
                 type="button"
-                onClick={() => notify('Démonstration : la commande n’est pas disponible.')}
+                onClick={() => notify('Merci ! Votre commande a bien été enregistrée ')}
                 className="btn btn-neon w-full text-lg"
               >
                 Commander
